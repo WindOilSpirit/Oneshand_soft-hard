@@ -1,0 +1,4 @@
+{
+  "status": "not_run",
+  "reason": "U1/U2 runtime deformable reaction validation T2/T3/T4 unavailable; stop before torque calibration per gate policy"
+}

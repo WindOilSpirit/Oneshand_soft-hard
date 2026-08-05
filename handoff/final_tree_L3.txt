@@ -1,0 +1,324 @@
+/root/autodl-tmp/hybrid_finger_sim
+├── README_zh.md
+├── assets
+│   ├── README_zh.md
+│   └── hybrid_finger
+│       ├── README_zh.md
+│       ├── cad_source
+│       └── usd
+├── configs
+│   ├── README_zh.md
+│   ├── ball_indentation_calibration.yaml
+│   ├── bending_torque_with_silicone_surrogate_v1.yaml
+│   ├── bending_with_silicone_real_torque_v1.yaml
+│   ├── ecoflex0010_material_v1.yaml
+│   ├── rigid_bending_sim_v1.yaml
+│   ├── rigid_bending_torque_v1.yaml
+│   ├── silicone_hyperelastic_source.yaml
+│   ├── silicone_physx_candidate_set.yaml
+│   ├── silicone_physx_equivalent.yaml
+│   ├── silicone_physx_equivalent_corrected.yaml
+│   ├── torque_logging_fields.yaml
+│   └── torque_measurement_protocol.yaml
+├── debug_camera_visibility.py
+├── docs
+│   ├── README_zh.md
+│   └── torque_measurement_protocol.md
+├── environment
+│   ├── README_zh.md
+│   ├── conda_environment.yml
+│   ├── git_commit.txt
+│   ├── git_status.txt
+│   ├── isaac_sim_version.txt
+│   ├── nvidia_smi.txt
+│   ├── pip_freeze.txt
+│   └── python_version.txt
+├── handoff
+│   ├── ABSOLUTE_PATH_AUDIT.md
+│   ├── CLEANUP_REPORT.md
+│   ├── EXPERIMENT_INDEX.csv
+│   ├── EXPERIMENT_INDEX.md
+│   ├── FAILED_AND_INVALID_RESULTS.md
+│   ├── FILE_DEPENDENCIES.md
+│   ├── OPEN_PROBLEMS.md
+│   ├── PARTIAL_RESULTS.md
+│   ├── README_HANDOFF.md
+│   ├── README_zh.md
+│   ├── SCRIPT_ENTRYPOINTS.md
+│   ├── USD_DEPENDENCIES.json
+│   ├── VALIDATED_COMPONENTS.md
+│   ├── VALIDATION_SUMMARY.md
+│   ├── build_file_count.txt
+│   ├── build_size.txt
+│   ├── cache_dirs_removed.txt
+│   ├── checksums.sha256
+│   ├── final_du.txt
+│   ├── final_file_count.txt
+│   ├── final_image_count.txt
+│   ├── final_script_count.txt
+│   ├── final_tree_L3.txt
+│   ├── final_usd_check.json
+│   ├── final_usd_count.txt
+│   ├── final_video_count.txt
+│   ├── kept_files.tsv
+│   ├── large_files_over_10MB.tsv
+│   ├── removed_files.tsv
+│   └── symlinks.txt
+├── handoff_inventory
+│   ├── README_zh.md
+│   ├── absolute_path_references.txt
+│   ├── all_files.tsv
+│   ├── all_python_files.txt
+│   ├── all_result_directories.txt
+│   ├── all_usd_files.txt
+│   ├── cleanup_dry_run.txt
+│   ├── cleanup_plan.tsv
+│   ├── directory_sizes.tsv
+│   ├── find_raw.tsv
+│   ├── initial_size.txt
+│   ├── initial_tree.txt
+│   ├── inventory_counts.txt
+│   ├── large_files.tsv
+│   └── original_size.txt
+├── minimal_rtx_camera.kit
+├── minimal_rtx_camera_test.py
+├── render_pingpong_fall.py
+├── results
+│   ├── README_zh.md
+│   ├── records_only
+│   │   ├── README_zh.md
+│   │   ├── ball_indentation
+│   │   ├── bending_torque_with_silicone_surrogate_v1
+│   │   ├── bending_with_silicone_real_torque_v1
+│   │   ├── bending_with_silicone_v1
+│   │   ├── cad_overlap_check_updated
+│   │   ├── contact_exploration
+│   │   ├── contact_torque_v3
+│   │   ├── rigid_bending_sim_v1
+│   │   ├── rigid_bending_torque_v1
+│   │   ├── rigid_finger_bend_render
+│   │   ├── rigid_finger_bend_render_from_golden
+│   │   ├── rigid_finger_theta2_plus10_render
+│   │   ├── runtime_validation_v5
+│   │   ├── runtime_validation_v5b
+│   │   ├── runtime_validation_v5f_impact
+│   │   ├── runtime_validation_v5j
+│   │   ├── runtime_validation_v5k
+│   │   ├── runtime_validation_v5n
+│   │   ├── silicone_material_fit
+│   │   ├── silicone_material_v1_tests
+│   │   ├── single_finger_bend_torque_with_silicone
+│   │   └── static_joint_plus20_render
+│   ├── runtime_validation_v5c_placement
+│   │   ├── README_zh.md
+│   │   ├── coordinate_readback.json
+│   │   ├── error.json
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   ├── placement_attempts.csv
+│   │   └── trajectory.csv
+│   ├── runtime_validation_v5d_state
+│   │   ├── README_zh.md
+│   │   ├── api_inventory.txt
+│   │   ├── collision_mesh_audit.json
+│   │   ├── error.json
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   ├── free_translation
+│   │   ├── kinematic_targets_after_fix.csv
+│   │   ├── kinematic_targets_before_fix.csv
+│   │   ├── lifecycle_state.csv
+│   │   ├── minimal_impact
+│   │   ├── topology_audit.json
+│   │   └── velocity_calibration.csv
+│   ├── runtime_validation_v5e_exact_steps
+│   │   ├── README_zh.md
+│   │   ├── callback_step_log.csv
+│   │   ├── current_damping_case.csv
+│   │   ├── damping_readback.csv
+│   │   ├── damping_readback.json
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   ├── outer_loop_step_audit.csv
+│   │   ├── physxschema_deformable_methods.txt
+│   │   ├── zero_damping_case.csv
+│   │   └── zero_damping_small_velocity_case.csv
+│   ├── runtime_validation_v5g_collision_registration
+│   │   ├── README_zh.md
+│   │   ├── control_matrix
+│   │   ├── cooking_and_physx_log.txt
+│   │   ├── deformable_schema_audit.json
+│   │   ├── filtering_audit.json
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   ├── mass_material_audit.json
+│   │   ├── physics_scene_audit.json
+│   │   ├── stage_inventory.json
+│   │   └── state_write_audit.md
+│   ├── runtime_validation_v5h_official_coupon_rebuild
+│   │   ├── H00_official_rebuilt_custom_coupon
+│   │   ├── README_zh.md
+│   │   ├── final_report.md
+│   │   └── final_summary.json
+│   ├── runtime_validation_v5i_material_damping
+│   │   ├── README_zh.md
+│   │   ├── comparison.csv
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   ├── material_readback.json
+│   │   ├── relaxation_D0
+│   │   ├── relaxation_D1
+│   │   ├── relaxation_D2
+│   │   ├── slow_compression
+│   │   ├── stiffness_E_double
+│   │   ├── stiffness_E_half
+│   │   └── stiffness_E_target
+│   ├── runtime_validation_v5l
+│   │   ├── README_zh.md
+│   │   ├── damping_collision_compatibility
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   └── prismatic_plate_free_motion
+│   ├── runtime_validation_v5m
+│   │   ├── G00_free_rigid_body
+│   │   ├── G01_passive_prismatic
+│   │   ├── G02_official_constant_drive
+│   │   ├── G03_runtime_target_drive
+│   │   ├── G04_project_plate
+│   │   ├── README_zh.md
+│   │   ├── final_report.md
+│   │   ├── final_summary.json
+│   │   └── schema_inventory.json
+│   ├── silicone_material_fit_corrected
+│   │   ├── README_zh.md
+│   │   ├── corrected_fit_report.md
+│   │   ├── model_quality_vs_projection.csv
+│   │   ├── ogden_corrected_fit.csv
+│   │   ├── raw_data_range_fit.csv
+│   │   └── source_formula_verification.json
+│   ├── silicone_material_fit_uncertainty
+│   │   ├── README_zh.md
+│   │   ├── measurement_uncertainty.json
+│   │   ├── raw_low_strain_audit.csv
+│   │   └── uncertainty_report.md
+│   ├── silicone_material_v1
+│   │   ├── README_zh.md
+│   │   ├── material_readback.json
+│   │   └── material_v1_report.md
+│   ├── single_finger_bend_torque
+│   │   ├── README_zh.md
+│   │   ├── final_report.md
+│   │   ├── run_error.json
+│   │   ├── silicone_enabled_failure.json
+│   │   ├── single_bend_torque.csv
+│   │   ├── single_finger_bend_torque_scene_rigid_fallback.usd
+│   │   └── summary.json
+│   ├── torque_debug_file_manifest
+│   │   ├── README_zh.md
+│   │   ├── all_candidates.txt
+│   │   ├── code_dependency_map.md
+│   │   ├── data_file_summary.csv
+│   │   ├── missing_information.md
+│   │   └── required_files.md
+│   ├── torque_protocol_design
+│   │   ├── README_zh.md
+│   │   └── implementation_checklist.md
+│   └── unit_timing_v4
+│       ├── README_zh.md
+│       ├── dimension_audit.md
+│       ├── dimension_table.csv
+│       ├── final_report.md
+│       ├── old_results_invalid_for_physical_interpretation.txt
+│       ├── part3_collider_audit.csv
+│       ├── part3_collider_report.md
+│       ├── timing_audit
+│       ├── torque_calibration
+│       ├── u1_mm
+│       ├── u1_u2_validation.csv
+│       ├── u1_u2_validation.json
+│       └── u2_coupon
+├── results_min_test.txt
+├── rigid_pingpong_ball_test.py
+├── scripts
+│   ├── README_zh.md
+│   ├── analyze_bending_torque_with_silicone_surrogate_v1.py
+│   ├── analyze_rigid_bending_torque_v1.py
+│   ├── apply_silicone_material_v1.py
+│   ├── audit_attachment_filtering_v3.py
+│   ├── audit_collider_geometry_v3.py
+│   ├── audit_contact_exploration_versions.py
+│   ├── audit_deformable_collision_registration_v5g.py
+│   ├── audit_deformable_topology.py
+│   ├── audit_dimensionful_properties_v4.py
+│   ├── audit_initial_silicone_hardware_overlap.py
+│   ├── audit_low_strain_uncertainty.py
+│   ├── audit_physics_units_v3.py
+│   ├── audit_pla_mass_properties_v5b.py
+│   ├── audit_rigid_bending_baseline_v1.py
+│   ├── audit_rigid_mass_properties_v5.py
+│   ├── build_pla_rigid_properties_v5b.py
+│   ├── build_u1_mm_corrected_v4.py
+│   ├── build_u2_si_coupon_v4.py
+│   ├── calibrate_coupon_runtime_state_v5d.py
+│   ├── calibrate_silicone_ball_indentation.py
+│   ├── check_updated_cad_overlap.py
+│   ├── contact_exploration_utils.py
+│   ├── convert_soft_hard_cad.py
+│   ├── create_soft_hard_visual_usd.py
+│   ├── extract_silicone_influenced_drive_torque_v1.py
+│   ├── fit_ecoflex0010_corrected.py
+│   ├── fit_hyperelastic_to_physx.py
+│   ├── fit_indentation_E.py
+│   ├── fix_coupon_plate_placement_v5c.py
+│   ├── plot_and_render_selected_h00_with_pingpong.py
+│   ├── plot_contact_torque_v3.py
+│   ├── plot_runtime_validation_v5.py
+│   ├── plot_u1_u2_validation_v4.py
+│   ├── rebuild_custom_coupon_official_v5h.py
+│   ├── render_coupon_impact_v5b_attempt3_stride10.py
+│   ├── render_initial_state_with_pingpong.py
+│   ├── render_single_finger_bend_torque_with_silicone_frames.py
+│   ├── render_single_finger_formal_result_gate_frames.py
+│   ├── render_single_finger_initial_hold_corrected_visual_frames.py
+│   ├── render_single_finger_initial_hold_with_silicone_frames.py
+│   ├── render_single_finger_silicone_gate_frames.py
+│   ├── render_soft_hard_bending_videos.py
+│   ├── render_soft_hard_visual.py
+│   ├── render_static_joint_plus20.py
+│   ├── render_theta2_30deg_corrected_sparse_frames.py
+│   ├── repair_and_impact_coupon_v5b.py
+│   ├── run_bending_contact_torque_v3.py
+│   ├── run_bending_with_silicone_real_torque_v1.py
+│   ├── run_collision_filter_scan.py
+│   ├── run_contact_mode_sweep_theta2_30deg.py
+│   ├── run_contact_offset_scan.py
+│   ├── run_coupon_runtime_validation_v5.py
+│   ├── run_hybrid_scan.py
+│   ├── run_joint_torque_calibration_v5.py
+│   ├── run_kinematic_diagnostic.py
+│   ├── run_minimal_coupon_plate_impact_v5f.py
+│   ├── run_part2_collider_scan.py
+│   ├── run_rigid_bending_sim_v1.py
+│   ├── run_rigid_deformable_contact_scan.py
+│   ├── run_rigid_finger_bend_render.py
+│   ├── run_rigid_finger_bend_render_from_golden.py
+│   ├── run_rigid_finger_theta2_plus10_render.py
+│   ├── run_root_attachment_scan.py
+│   ├── run_silicone_material_v1_tests.py
+│   ├── run_single_finger_bend_torque.py
+│   ├── run_single_finger_bend_torque_with_silicone.py
+│   ├── run_updated_cad_contact_static_smoke.py
+│   ├── summarize_contact_exploration.py
+│   ├── validate_damping_and_kinematic_plate_v5j.py
+│   ├── validate_damping_collision_and_prismatic_plate_v5l.py
+│   ├── validate_ecoflex_material_damping_v5i.py
+│   ├── validate_exact_physics_steps_v5e.py
+│   ├── validate_legacy_damping_and_kinematic_target_v5k.py
+│   ├── validate_minimal_prismatic_drive_v5m.py
+│   ├── validate_prismatic_plate_coupon_compression_v5n.py
+│   └── validate_units_timing_v4.py
+├── smoke_test_gpu_dynamics.py
+├── smoke_test_headless.py
+└── visualize_pingpong_fall_2d.py
+
+71 directories, 250 files

@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "index 1 is out of bounds for axis 0 with size 1",
+  "traceback": "Traceback (most recent call last):\n  File \"scripts/run_rigid_finger_theta2_plus10_render.py\", line 598, in main\n    summary, rows = run(app)\n                    ^^^^^^^^\n  File \"scripts/run_rigid_finger_theta2_plus10_render.py\", line 489, in run\n    actual_deg = math.degrees(float(pos[theta2_i]))\n                                    ~~~^^^^^^^^^^\nIndexError: index 1 is out of bounds for axis 0 with size 1\n"
+}

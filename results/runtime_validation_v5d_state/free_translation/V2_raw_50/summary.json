@@ -1,0 +1,41 @@
+{
+  "raw_velocity": -50.0,
+  "set_before_velocity_mean_y": 2.408206250947842e-05,
+  "immediate_readback_mean_y": -50.0,
+  "first_tick_readback_mean_y": -42.53403091430664,
+  "tenth_tick_readback_mean_y": -9.342296481132507,
+  "ten_step_displacement_mm": -4.063939273357391,
+  "velocity_overwritten_after_first_tick": true,
+  "zero_velocity_stability": [
+    {
+      "phase": "zero_velocity_stability",
+      "step": 0,
+      "COM_y": 6.0,
+      "vel_mean_y": 0.0
+    },
+    {
+      "phase": "zero_velocity_stability",
+      "step": 1,
+      "COM_y": 6.000000022351742,
+      "vel_mean_y": 4.124621636947268e-05
+    },
+    {
+      "phase": "zero_velocity_stability",
+      "step": 2,
+      "COM_y": 5.999999992549419,
+      "vel_mean_y": 4.7356281811516965e-06
+    },
+    {
+      "phase": "zero_velocity_stability",
+      "step": 3,
+      "COM_y": 5.999999962747097,
+      "vel_mean_y": 4.9161163389044304e-06
+    },
+    {
+      "phase": "zero_velocity_stability",
+      "step": 4,
+      "COM_y": 5.999999955296516,
+      "vel_mean_y": 1.1519623512867838e-05
+    }
+  ]
+}

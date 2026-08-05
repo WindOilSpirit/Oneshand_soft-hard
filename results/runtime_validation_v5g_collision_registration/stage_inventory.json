@@ -1,0 +1,48 @@
+{
+  "prims": [
+    {
+      "path": "/World",
+      "type": "Xform",
+      "schemas": []
+    },
+    {
+      "path": "/World/PhysicsScene",
+      "type": "PhysicsScene",
+      "schemas": [
+        "PhysxSceneAPI"
+      ]
+    },
+    {
+      "path": "/World/Materials",
+      "type": "",
+      "schemas": []
+    },
+    {
+      "path": "/World/Materials/Ecoflex_v5g",
+      "type": "Material",
+      "schemas": [
+        "OmniPhysicsDeformableMaterialAPI",
+        "OmniPhysicsBaseMaterialAPI"
+      ]
+    },
+    {
+      "path": "/World/Coupon",
+      "type": "TetMesh",
+      "schemas": [
+        "OmniPhysicsDeformableBodyAPI",
+        "OmniPhysicsBodyAPI",
+        "OmniPhysicsVolumeDeformableSimAPI",
+        "PhysicsCollisionAPI",
+        "MaterialBindingAPI",
+        "PhysxBaseDeformableBodyAPI"
+      ]
+    },
+    {
+      "path": "/World/BottomPlate_v5g",
+      "type": "Cube",
+      "schemas": [
+        "PhysicsCollisionAPI"
+      ]
+    }
+  ]
+}

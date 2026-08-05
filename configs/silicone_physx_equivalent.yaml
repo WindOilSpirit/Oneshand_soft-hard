@@ -1,0 +1,40 @@
+material:
+  name: silicone_outer_sheath
+  source_model: neo_hookean
+  source_convention: W = mu/2 * (I1_bar - 3)
+  source_units: MPa
+  simulation_model: PhysX_equivalent_deformable
+recommended:
+  youngs_modulus_pa: 68212.9459673895
+  poissons_ratio: 0.49499023233264666
+  density_kg_m3: null
+  dynamic_friction: null
+  static_friction: null
+  elasticity_damping_s_inv: null
+debug_stable:
+  youngs_modulus_pa: 68181.98635558812
+  poissons_ratio: 0.45
+fit:
+  compression_lambda_range:
+  - 0.7
+  - 1.0
+  tension_lambda_range:
+  - 1.0
+  - 1.3
+  shear_gamma_range:
+  - 0.0
+  - 0.5
+  weights:
+    compression: 0.5
+    shear: 0.3
+    tension: 0.2
+  compression_nrmse: 0.047819599224826904
+  tension_nrmse: 0.06822398780263793
+  shear_nrmse: 0.02759341020467169
+  total_loss: 0.0023026784233674148
+limitations:
+- density cannot be inferred from static hyperelastic coefficients
+- friction cannot be inferred from static hyperelastic coefficients
+- damping cannot be inferred from static hyperelastic coefficients
+- equivalent E and nu depend on the selected task strain range
+- the final material must be calibrated using a component-level indentation experiment

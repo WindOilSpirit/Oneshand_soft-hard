@@ -1,0 +1,31 @@
+{
+  "case": "DC0_baseline",
+  "helper_ok": true,
+  "appliedSchemas": [
+    "OmniPhysicsDeformableBodyAPI",
+    "OmniPhysicsBodyAPI",
+    "OmniPhysicsVolumeDeformableSimAPI",
+    "PhysicsCollisionAPI",
+    "MaterialBindingAPI"
+  ],
+  "collision_node_count": 8,
+  "collision_element_count": 5,
+  "simulation_element_count": 5,
+  "active_deformable_collider_count": 1,
+  "deformableBodyEnabled": {
+    "exists_on_prim": false,
+    "authored": false,
+    "composed": null
+  },
+  "collisionEnabled": {
+    "exists_on_prim": true,
+    "authored": false,
+    "composed": true
+  },
+  "first_velocity_change_step": 6,
+  "max_penetration_mm": 1.5114119052886963,
+  "max_relative_deformation_mm": 1.0786801442437903e-05,
+  "final_mean_velocity_mm_s": -14.86686110496521,
+  "all_finite": true,
+  "collided": true
+}

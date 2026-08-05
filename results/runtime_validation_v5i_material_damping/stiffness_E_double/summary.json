@@ -1,0 +1,52 @@
+{
+  "initial_displacement_mm": -0.2999992370605469,
+  "first_equilibrium_crossing_time_s": 0.004,
+  "first_positive_peak": [
+    0.005999999999999998,
+    0.1825118064880371
+  ],
+  "first_negative_peak": [
+    0.009999999999999998,
+    -0.13029193878173828
+  ],
+  "peak_count": 25,
+  "first_peak_amplitude_mm": 0.1825118064880371,
+  "adjacent_same_sign_peak_decay_ratio": 0.45340394229291253,
+  "one_over_e_decay_time_s": 0.0019999999999999983,
+  "residual_displacement_0p5s_mm": -9.393692016601562e-05,
+  "residual_displacement_1p0s_mm": -9.393692016601562e-05,
+  "maximum_node_speed_mm_s": 139.97071721741403,
+  "maximum_absolute_volume_change_percent": 0.9999974568684844,
+  "has_nan_or_inf": false,
+  "has_negative_tet_volume": false,
+  "entered_sleep": "unavailable",
+  "first_two_same_sign_peak_interval_s": 0.012000000000000004,
+  "estimated_main_frequency_Hz": 83.33333333333331,
+  "maximum_recovery_speed_mm_s": 139.97071721741403,
+  "case": "stiffness_E_double",
+  "usd": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
+  "helper_ok": true,
+  "youngsModulus_stage": 110.0,
+  "elasticityDamping": 0.0,
+  "settlingDamping": 0.0,
+  "settlingThreshold": 0.0,
+  "axis": 0,
+  "fixed_node_ids": [
+    0,
+    3,
+    4,
+    7
+  ],
+  "dynamic_node_ids": [
+    1,
+    2,
+    5,
+    6
+  ],
+  "rest_length_mm": 30.0,
+  "initial_compression_mm": 0.3,
+  "steps_recorded": 501,
+  "callback_count": 500,
+  "exact_step_ok": true,
+  "result_valid": true
+}

@@ -1,0 +1,201 @@
+protocol:
+  name: formal_torque_measurement_protocol
+  isaac_sim_version: 6.0.1
+  status: design_only
+  run_full_finger_formal_experiment: false
+  run_minus_30deg_formal_experiment: false
+  generate_placeholder_results: false
+  invalid_legacy_peak_Nm: 29.75
+  invalid_legacy_peak_policy: do_not_use_or_reinterpret
+
+units:
+  metersPerUnit: 0.001
+  kilogramsPerUnit: 1.0
+  gravityMagnitude: 0.0
+  angle_csv: rad
+  torque_after_calibration: N_m
+  force: N
+  time: s
+  gap_penetration_attachment_error: mm
+
+physics:
+  physics_dt_s: 0.002
+  physics_frequency_Hz: 500
+  rigid_body_disableGravity: true
+  accepted_single_step_api: SimulationManager.step(steps=1)
+  rejected_single_step_apis:
+    - app.update()
+    - simulation_app.update()
+  exact_step_validation:
+    required: true
+    callback_event: PHYSICS_POST_STEP
+    expected_callbacks_per_step: 1
+    expected_simulation_time_delta_s: 0.002
+    output_files:
+      - callback_step_log.csv
+      - timing_validation_summary.json
+
+gate_sequence:
+  formal_full_finger_torque_allowed: false
+  required_gates:
+    - id: G01
+      name: official_custom_coupon_rebuild
+      status: pending
+    - id: G02
+      name: coupon_simple_box_real_collision
+      status: pending
+    - id: G03
+      name: no_full_penetration
+      status: pending
+    - id: G04
+      name: ecoflex_material_basic_validation
+      status: pending
+    - id: G05
+      name: settlingDamping_usage_clarified
+      status: pending
+    - id: G06
+      name: simplified_single_joint_soft_hard_coupling
+      status: pending
+    - id: G07
+      name: root_attachment_validation
+      status: pending
+    - id: G08
+      name: part1_contact_validation
+      status: pending
+    - id: G09
+      name: full_finger_small_angle_bending
+      status: pending
+    - id: G10
+      name: independent_torque_api_calibration
+      status: pending
+    - id: G11
+      name: rigid_body_mass_inertia_sources_documented
+      status: pending
+    - id: G12
+      name: exact_physics_step_time_for_all_data
+      status: pending
+
+trajectory_phases:
+  - initialization
+  - settling
+  - acceleration
+  - constant_or_mid_motion
+  - deceleration
+  - target_hold
+  - return_acceleration
+  - return_motion
+  - return_hold
+
+dynamic_total_torque:
+  enabled_after_gates_pass: true
+  trajectory_type: quintic_polynomial
+  sequence_deg:
+    start: 0.0
+    target: -30.0
+    target_hold: true
+    return: 0.0
+    return_hold: true
+  interpretation: dynamic_total_drive_torque_only
+  forbidden_interpretation: static_silicone_resistance_from_peak
+
+quasi_static_holding_torque:
+  enabled_after_gates_pass: true
+  target_angles_deg: [-2.0, -5.0, -10.0, -20.0, -30.0]
+  trajectory_type: slow_smooth_move_then_hold
+  steady_state:
+    velocity_threshold_rad_s: null
+    acceleration_threshold_rad_s2: null
+    torque_std_threshold_Nm: null
+    silicone_mean_node_speed_threshold_mm_s: null
+    silicone_max_node_speed_threshold_mm_s: null
+    required_continuous_duration_s: null
+    contact_state_must_be_stable: true
+    all_values_finite_required: true
+  report_statistics:
+    - mean_torque_Nm
+    - std_torque_Nm
+    - median_torque_Nm
+    - min_torque_Nm
+    - max_torque_Nm
+
+silicone_incremental_torque:
+  enabled_after_gates_pass: true
+  comparison_rule: same_actual_angle_or_same_experiment_phase
+  allow_csv_row_subtraction_only_if_strictly_synchronized: true
+  cases:
+    - id: R0
+      description: pure_PLA_rigid_finger
+      silicone: false
+      deformable: false
+      attachments: none
+      contact: none
+    - id: R1
+      description: rigid_finger_plus_silicone_root_attachment
+      silicone: true
+      deformable: true
+      attachments: root_only
+      contact: none_or_filtered
+    - id: R2
+      description: rigid_finger_plus_root_attachment_plus_part1_contact
+      silicone: true
+      deformable: true
+      attachments: root_only
+      contact: part1_only
+    - id: R3
+      description: complete_target_silicone_contact_model
+      silicone: true
+      deformable: true
+      attachments: final
+      contact: final
+  derived_metrics:
+    delta_tau_silicone: tau_with_silicone - tau_R0
+    delta_tau_attachment: tau_R1 - tau_R0
+    delta_tau_part1_contact: tau_R2 - tau_R1
+    delta_tau_remaining_contact: tau_R3 - tau_R2
+
+torque_api_calibration:
+  required_before_formal_experiment: true
+  gravity_based_pendulum_only_allowed: false
+  calibration_system: independent_single_dof_rigid_body
+  theory:
+    external_force_formula: tau_theory = dot(a, cross(r, F))
+    direct_external_torque_allowed: true
+  channels_to_compare:
+    - Articulation.get_dof_projected_joint_forces
+    - incoming_joint_torque_projected_to_axis
+    - EffortSensor
+    - JointStateSensor_effort_if_available
+  must_confirm:
+    - unit
+    - sign
+    - dof_mapping
+    - joint_axis_direction
+    - steady_state_reading
+    - dynamic_reading
+    - api_channel_differences
+  selected_primary_theta2_channel: null
+
+result_outputs_required_after_formal_run:
+  plots:
+    - torque_vs_time
+    - torque_vs_actual_angle
+    - angular_velocity_vs_time
+    - angular_acceleration_vs_time
+    - rigid_baseline_vs_silicone_cases
+    - silicone_incremental_torque_vs_angle
+    - loading_vs_unloading_torque_loop
+    - steady_state_torque_vs_target_angle
+    - maximum_penetration_vs_time
+    - silicone_deformation_vs_angle
+  summary_table_fields:
+    - case_id
+    - target_angle_deg
+    - mean_steady_torque_Nm
+    - std_steady_torque_Nm
+    - dynamic_peak_torque_Nm
+    - peak_phase
+    - silicone_incremental_torque_Nm
+    - maximum_penetration_mm
+    - maximum_attachment_error_mm
+    - result_valid
+

@@ -1,0 +1,25 @@
+{
+  "requested_experiment": "only base and part1 contact with silicone, theta2 -30 deg, monitor torque, render video if valid",
+  "attempts": [
+    {
+      "mode": "GPU contact_only base,part1 default contact params",
+      "status": "failed",
+      "failure": "unstable articulation at t=0; positions [-140246.9, 279969.1, 1324158.6]"
+    },
+    {
+      "mode": "GPU contact_only base,part1 zero contact offsets and zero friction",
+      "status": "failed",
+      "failure": "unstable articulation at t=0; positions [-8553.55, 10613.52, 389657.88]"
+    },
+    {
+      "mode": "CPU contact_only base,part1 zero offsets/friction",
+      "status": "invalid",
+      "failure": "PhysX deformable body requires GPU dynamics; run did not include valid silicone deformable contact",
+      "archive": "results/bending_with_silicone_real_torque_v1/invalid_attempt_contact_only_base_part1_cpu_no_deformable"
+    }
+  ],
+  "valid_result_available": false,
+  "video_generated": false,
+  "reason_no_video": "No physically valid contact-only base/part1 run completed; generating a video from invalid data would be misleading.",
+  "restored_generic_results_dir": "results/bending_with_silicone_real_torque_v1 restored from completed_theta2_30deg_kinematic_boundary_part3_part2"
+}

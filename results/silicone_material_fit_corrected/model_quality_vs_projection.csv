@@ -1,0 +1,5 @@
+model,S,AIC,role,physx_projection_error,ranking_note
+neo_hookean,0.89,-175.0,simple_baseline,small_strain_baseline_only,experimental quality is not replaced by PhysX projection loss
+mooney_rivlin,0.08,-3794.4,source_paper_candidate,,experimental quality is not replaced by PhysX projection loss
+yeoh,0.2,-2376.1,source_paper_candidate,,experimental quality is not replaced by PhysX projection loss
+ogden,0.02,-5842.3,primary_hyperelastic_reference,0.18909425107693936,experimental quality is not replaced by PhysX projection loss

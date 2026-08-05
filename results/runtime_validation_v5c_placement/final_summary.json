@@ -1,0 +1,99 @@
+{
+  "yellow_points_are_simulation_nodes": true,
+  "tensor_coordinate_interpretation": "runtime solver coordinates / other",
+  "old_233mm_gap_source": {
+    "old_gap_mm": 450.4074401855469,
+    "source": "old bottom plate was authored near USD local coupon points, while Warp tensor nodes are in runtime solver coordinates offset along upAxis; v5b also reused old plate AABB after tensor initialization.",
+    "coupon_root_has_233mm_translate": false,
+    "simulation_points_contain_233mm_offset": true,
+    "tensor_was_multiplied_by_local_to_world_again": false
+  },
+  "coupon_world_AABB": {
+    "min_xyz": [
+      0.8287455439567566,
+      450.4074401855469,
+      -6.5829925537109375
+    ],
+    "max_xyz": [
+      31.348234176635742,
+      460.5718994140625,
+      20.648530960083008
+    ],
+    "center_xyz": [
+      16.08848986029625,
+      455.4896697998047,
+      7.032769203186035
+    ],
+    "extent_xyz": [
+      30.519488632678986,
+      10.164459228515625,
+      27.231523513793945
+    ]
+  },
+  "plate_world_AABB": {
+    "min_xyz": [
+      -3.9478623121976852,
+      444.4074401855469,
+      -12.968433514237404
+    ],
+    "max_xyz": [
+      36.052137687802315,
+      449.4074401855469,
+      27.031566485762596
+    ],
+    "center_xyz": [
+      16.052137687802315,
+      446.9074401855469,
+      7.031566485762596
+    ],
+    "extent_xyz": [
+      40.0,
+      5.0,
+      40.0
+    ]
+  },
+  "pre_physics_actual_gap_mm": 1.0,
+  "placement_passed": true,
+  "initial_velocity_readback": -0.05,
+  "theoretical_contact_time_s": 0.02,
+  "first_near_or_contact_time_s": null,
+  "maximum_penetration_mm": 0.0,
+  "finite_deformation": true,
+  "attempts": [
+    {
+      "attempt_id": 0,
+      "coordinate_source": "old_v5b_bottom_plate_vs_tensor_nodes",
+      "coupon_bottom_world": 450.4074401855469,
+      "plate_center_commanded": -1.0,
+      "plate_center_readback": -1.0,
+      "plate_top_world": 0.0,
+      "actual_gap": 450.4074401855469,
+      "failure_reason": "reproduces large old tensor-vs-plate gap",
+      "next_change": "try USD world node AABB"
+    },
+    {
+      "attempt_id": 1,
+      "coordinate_source": "USD world node AABB",
+      "coupon_bottom_world": 1.0,
+      "plate_center_commanded": -2.5,
+      "plate_center_readback": -2.5,
+      "plate_top_world": 0.0,
+      "actual_gap": 1.0,
+      "failure_reason": "",
+      "next_change": "use Tensor node AABB"
+    },
+    {
+      "attempt_id": 2,
+      "coordinate_source": "Tensor node AABB",
+      "coupon_bottom_world": 450.4074401855469,
+      "plate_center_commanded": 446.9074401855469,
+      "plate_center_readback": 446.9074401855469,
+      "plate_top_world": 449.4074401855469,
+      "actual_gap": 1.0,
+      "failure_reason": "",
+      "next_change": "repair repeated transform or stop if no repeated transform found"
+    }
+  ],
+  "pre_physics_placement_png": "results/runtime_validation_v5c_placement/pre_physics_placement.png",
+  "final_report": "results/runtime_validation_v5c_placement/final_report.md"
+}

@@ -1,0 +1,132 @@
+{
+  "stage": {
+    "upAxis": "Y",
+    "metersPerUnit": 0.001,
+    "kilogramsPerUnit": 1.0,
+    "gravityMagnitude": 0.0,
+    "coupon_motion_direction": "negative_Y",
+    "bottom_plate_side": "negative_Y",
+    "initial_velocity_direction": [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  },
+  "debug_markers": {
+    "marker_count": 8,
+    "indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "position_data_source": "Warp Tensor DeformablePrim.get_nodal_positions()",
+    "coordinate_extra_root_transform_applied": false,
+    "updated_each_physics_tick": true,
+    "is_real_deformable_render_mesh": false
+  },
+  "tet": {
+    "original_inverted_tets": [
+      3
+    ],
+    "set_physics_volume_deformable_body": true
+  },
+  "coordinates": {
+    "simulation_mesh_local_points": {
+      "min_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "max_xyz": [
+        30.0,
+        11.0,
+        10.0
+      ],
+      "center_xyz": [
+        15.0,
+        6.0,
+        5.0
+      ],
+      "extent_xyz": [
+        30.0,
+        10.0,
+        10.0
+      ]
+    },
+    "simulation_mesh_usd_world_points": {
+      "min_xyz": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "max_xyz": [
+        30.0,
+        11.0,
+        10.0
+      ],
+      "center_xyz": [
+        15.0,
+        6.0,
+        5.0
+      ],
+      "extent_xyz": [
+        30.0,
+        10.0,
+        10.0
+      ]
+    },
+    "warp_tensor_simulation_nodal_positions": {
+      "min_xyz": [
+        0.8287455439567566,
+        450.4074401855469,
+        -6.5829925537109375
+      ],
+      "max_xyz": [
+        31.348234176635742,
+        460.5718994140625,
+        20.648530960083008
+      ],
+      "center_xyz": [
+        16.08848986029625,
+        455.4896697998047,
+        7.032769203186035
+      ],
+      "extent_xyz": [
+        30.519488632678986,
+        10.164459228515625,
+        27.231523513793945
+      ]
+    },
+    "tensor_vs_local_max_abs_error": 449.69476318359375,
+    "tensor_vs_usd_world_max_abs_error": 449.69476318359375,
+    "tensor_coordinate_interpretation": "runtime solver coordinates / other"
+  },
+  "coupon_xform_chain": [
+    {
+      "prim_path": "/World",
+      "xform_ops": [],
+      "resetXformStack": false,
+      "local_transform": "( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )",
+      "world_transform": "( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )"
+    },
+    {
+      "prim_path": "/World/Coupon",
+      "xform_ops": [],
+      "resetXformStack": false,
+      "local_transform": "( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )",
+      "world_transform": "( (1, 0, 0, 0), (0, 1, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1) )"
+    }
+  ],
+  "offset_233mm_analysis": {
+    "old_gap_mm": 450.4074401855469,
+    "source": "old bottom plate was authored near USD local coupon points, while Warp tensor nodes are in runtime solver coordinates offset along upAxis; v5b also reused old plate AABB after tensor initialization.",
+    "coupon_root_has_233mm_translate": false,
+    "simulation_points_contain_233mm_offset": true,
+    "tensor_was_multiplied_by_local_to_world_again": false
+  }
+}

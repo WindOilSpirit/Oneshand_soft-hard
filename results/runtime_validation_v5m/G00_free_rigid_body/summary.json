@@ -1,0 +1,23 @@
+{
+  "actual_displacement": [
+    0.0,
+    0.9999942521099001,
+    0.0
+  ],
+  "y_displacement_mm": 0.9999942521099001,
+  "x_displacement_mm": 0.0,
+  "z_displacement_mm": 0.0,
+  "motion_source": "usd_initial_velocity",
+  "kinematicEnabled": {
+    "exists": true,
+    "authored": true,
+    "value": false
+  },
+  "startsAsleep": {
+    "exists": true,
+    "authored": true,
+    "value": false
+  },
+  "all_finite": true,
+  "passed": true
+}

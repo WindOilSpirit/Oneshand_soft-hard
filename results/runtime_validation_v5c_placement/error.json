@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "too many values to unpack (expected 2)",
+  "traceback": "Traceback (most recent call last):\n  File \"scripts/fix_coupon_plate_placement_v5c.py\", line 492, in run\n    \"coupon_xform_chain\": xform_chain(stage, \"/World/Coupon\"),\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts/fix_coupon_plate_placement_v5c.py\", line 229, in xform_chain\n    local, resets = xf.GetLocalTransformation()\n    ^^^^^^^^^^^^^\nValueError: too many values to unpack (expected 2)\n"
+}

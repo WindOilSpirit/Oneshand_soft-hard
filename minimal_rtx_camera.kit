@@ -1,0 +1,48 @@
+[package]
+title = "Hybrid Finger Minimal RTX Camera"
+version = "0.1.0"
+
+[dependencies]
+"isaacsim.core.experimental.objects" = {}
+"isaacsim.core.experimental.prims" = {}
+"isaacsim.core.experimental.utils" = {}
+"isaacsim.core.api" = {}
+"isaacsim.core.utils" = {}
+"isaacsim.core.rendering_manager" = {}
+"isaacsim.sensors.experimental.rtx" = {}
+"isaacsim.simulation_app" = {}
+"omni.hydra.rtx" = {}
+"omni.kit.loop-isaac" = {}
+"omni.kit.renderer.core" = {}
+"omni.kit.viewport.window" = {}
+"omni.physx" = {}
+"omni.replicator.core" = {}
+"omni.syntheticdata" = {}
+"omni.usd" = {}
+
+[settings.app]
+name = "Hybrid-Finger Minimal RTX Camera"
+version = "0.1.0"
+settings.persistent = false
+settings.fabricDefaultStageFrameHistoryCount = 3
+gatherRenderResults = true
+useFabricSceneDelegate = true
+vulkan = true
+enableDeveloperWarnings = false
+
+[settings.app.exts.folders]
+'++' = [
+    "/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/exts",
+    "/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/extscache",
+    "/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/extsDeprecated",
+    "/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/apps",
+]
+
+[settings]
+exts."omni.kit.renderer.core".present.enabled = false
+renderer.asyncInit = false
+renderer.gpuEnumeration.glInterop.enabled = false
+rtx.hydra.supportMultiTickRate = true
+rtx.rendering.perSensorTickTlas = true
+omni.replicator.asyncRendering = false
+foundation.verifyOsVersion.enabled = false

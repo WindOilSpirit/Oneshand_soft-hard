@@ -1,0 +1,55 @@
+{
+  "case": "attempt3",
+  "mass_props": {
+    "volume_mm3": 3000.0,
+    "mass_kg": 0.0037500000000000003,
+    "Ixx_kg_mm2": 0.28250000000000003,
+    "Iyy_kg_mm2": 1.0625000000000002,
+    "Izz_kg_mm2": 0.7825000000000001
+  },
+  "joint_axis": "Y",
+  "joint_appliedSchemas": [
+    "PhysicsJointStateAPI:linear",
+    "PhysicsDriveAPI:linear"
+  ],
+  "drive_info": {
+    "drive_instance": "linear",
+    "targetPosition": {
+      "exists_on_prim": true,
+      "authored": true,
+      "composed": 0.0
+    },
+    "targetVelocity": {
+      "exists_on_prim": true,
+      "authored": true,
+      "composed": 0.0
+    },
+    "stiffness": {
+      "exists_on_prim": true,
+      "authored": true,
+      "composed": 120.0
+    },
+    "damping": {
+      "exists_on_prim": true,
+      "authored": true,
+      "composed": 4.0
+    },
+    "maxForce": {
+      "exists_on_prim": true,
+      "authored": true,
+      "composed": 5.0
+    }
+  },
+  "drive_params": {
+    "stiffness": 120.0,
+    "damping": 4.0,
+    "max_force": 5.0
+  },
+  "max_tracking_error_mm": 0.8,
+  "actual_total_displacement_mm": 0.0,
+  "return_residual_error_mm": 0.0,
+  "callback_count_total": 701,
+  "simulation_time_s": 1.402,
+  "all_finite": true,
+  "passed": false
+}

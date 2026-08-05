@@ -1,0 +1,22 @@
+{
+  "case": "H00_official_rebuilt_custom_coupon",
+  "usd": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
+  "condition": "2mm_gap_50mm_s_500Hz_zero_gravity",
+  "initial_gap_mm": 2.0,
+  "first_velocity_change_step": 6,
+  "initial_mean_velocity_y_mm_s": -50.0,
+  "final_mean_velocity_y_mm_s": -14.86686110496521,
+  "maximum_penetration_mm": 1.5114113092422485,
+  "maximum_relative_deformation_mm": 1.0786801442437903e-05,
+  "finite_deformation": true,
+  "no_full_penetration": true,
+  "velocity_changed": true,
+  "all_finite": true,
+  "callback_count": 60,
+  "exact_step_ok": true,
+  "simulation_nodes": 8,
+  "collision_nodes": 8,
+  "simulation_elements": 5,
+  "collision_elements": 5,
+  "pass": true
+}

@@ -1,0 +1,17 @@
+整理前体积: 591M
+预计整理后体积: 15M
+预计删除体积: 485372489 bytes
+保留文件数: 369
+删除文件数: 2321
+最大保留文件: results/torque_debug_file_manifest/all_candidates.txt (109728145 bytes)
+将删除的USD:
+results/cad_overlap_check_updated/backups/soft_hard_geometry_before_update.usd
+results/rigid_finger_bend_render/rigid_finger_bend_render_scene.usd
+results/rigid_finger_bend_render_from_golden/rigid_finger_bend_render_scene.usd
+results/rigid_finger_theta2_plus10_render/rigid_finger_theta2_plus10_render_scene.usd
+results/single_finger_bend_torque/single_finger_bend_torque_scene.usd
+results/single_finger_bend_torque/single_finger_bend_torque_scene_silicone_enabled.usd
+results/single_finger_bend_torque_with_silicone/single_finger_bend_with_silicone_scene.usd
+
+被保留脚本或USD引用的将删除USD:
+

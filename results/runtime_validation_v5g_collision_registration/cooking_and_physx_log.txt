@@ -1,0 +1,1 @@
+See Isaac Sim Kit log for full runtime messages. Script did not observe contact response in control matrix.

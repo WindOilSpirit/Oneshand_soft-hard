@@ -1,0 +1,1690 @@
+{
+  "build_root": "/root/autodl-tmp/hybrid_finger_sim",
+  "usd_count": 89,
+  "missing_count": 0,
+  "missing": [],
+  "usd_files": [
+    {
+      "usd": "assets/hybrid_finger/usd/contact_torque_v3_unit_audit_source.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/contact_torque_v3_unit_audit_source.usd",
+          "realPath": "assets/hybrid_finger/usd/contact_torque_v3_unit_audit_source.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7b39da0:contact_torque_v3_unit_audit_source-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m0p05.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m0p05.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m0p05.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bbe850:coupon_free_translation_v5d_raw_m0p05-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m50p0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7b88850:coupon_free_translation_v5d_raw_m50p0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m50p0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m50p0.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bbdab0:coupon_impact_v5b_attempt_1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_1.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_2.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_2.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_2.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7b907c0:coupon_impact_v5b_attempt_2-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_3.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7b92370:coupon_impact_v5b_attempt_3-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_3.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_3.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_minimal_impact_v5d.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_minimal_impact_v5d.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_minimal_impact_v5d.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7b2aa80:coupon_minimal_impact_v5d-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_placement_v5c.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7b255a0:coupon_plate_placement_v5c-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_placement_v5c.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_placement_v5c.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7b93690:coupon_plate_v5g_C00_official_deformable_official_plate-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bc5900:coupon_plate_v5g_C01_official_deformable_v5f_plate-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7b93690:coupon_plate_v5g_C10_custom_coupon_official_plate-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bc5900:coupon_plate_v5g_C11_custom_coupon_v5f_plate-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7b94510:coupon_plate_v5g_M0_density_binding-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bc5b30:coupon_plate_v5g_M1_explicit_mass-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7b94510:coupon_plate_v5h_H00_official_rebuilt_custom_coupon-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N00_alignment_probe.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N00_alignment_probe.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N00_alignment_probe.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7be0e10:coupon_plate_v5n_N00_alignment_probe-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N00_schema.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N00_schema.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N00_schema.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bda8f0:coupon_plate_v5n_N00_schema-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_alignment_probe.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bdc380:coupon_plate_v5n_N01_alignment_probe-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N01_alignment_probe.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_alignment_probe.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bda8f0:coupon_plate_v5n_N01_attempt1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt1.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt2.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bdc380:coupon_plate_v5n_N01_attempt2-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt2.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt2.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_alignment_probe.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N02_alignment_probe.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_alignment_probe.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bda8f0:coupon_plate_v5n_N02_alignment_probe-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt1.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bdc380:coupon_plate_v5n_N02_attempt1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt2.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt2.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt2.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bca950:coupon_plate_v5n_N02_attempt2-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_state_lifecycle_v5d.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bdc380:coupon_state_lifecycle_v5d-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_state_lifecycle_v5d.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_state_lifecycle_v5d.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf2c90:coupon_v5e_current_damping_case-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5e_outer_loop_audit.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_outer_loop_audit.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5e_outer_loop_audit.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7be6f10:coupon_v5e_outer_loop_audit-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bd7700:coupon_v5e_zero_damping_case-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf4130:coupon_v5e_zero_damping_small_velocity_case-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bca950:coupon_v5f_baseline_free_motion-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion_probe.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion_probe.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion_probe.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf4bf0:coupon_v5f_baseline_free_motion_probe-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bf2c90:coupon_v5f_impact_attempt_0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0_probe.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bebf90:coupon_v5f_impact_attempt_0_probe-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0_probe.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0_probe.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bd7700:coupon_v5f_impact_attempt_1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_1.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_0.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c004a0:coupon_v5f_impact_attempt_2_offset_0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bd7700:coupon_v5f_impact_attempt_2_offset_1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_material_readback.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_material_readback.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_material_readback.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf27b0:coupon_v5i_material_readback-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_relaxation_D0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D0.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf2c90:coupon_v5i_relaxation_D0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c15100:coupon_v5i_relaxation_D1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_relaxation_D1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D1.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D2.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_relaxation_D2.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D2.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bfd120:coupon_v5i_relaxation_D2-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_slow_compression.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c004a0:coupon_v5i_slow_compression-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_slow_compression.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_slow_compression.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bd7700:coupon_v5i_stiffness_E_double-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_half.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bf27b0:coupon_v5i_stiffness_E_half-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_half.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_half.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_target.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bf2c90:coupon_v5i_stiffness_E_target-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_target.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_target.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_ED0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_ED0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_ED0.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c15100:coupon_v5j_ED0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_ED01.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_ED01.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_ED01.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c03790:coupon_v5j_ED01-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_ED05.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c004a0:coupon_v5j_ED05-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_ED05.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_ED05.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_S0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c4f1c0:coupon_v5j_S0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_S0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_S0.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_S10.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_S10.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_S10.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf27b0:coupon_v5j_S10-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_direct_node_control.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c39170:coupon_v5j_direct_node_control-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_direct_node_control.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_direct_node_control.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5j_kinematic_plate.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_kinematic_plate.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5j_kinematic_plate.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c15100:coupon_v5j_kinematic_plate-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_B_C0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c39170:coupon_v5k_B_C0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_C0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_C0.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_B_C10.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c38b60:coupon_v5k_B_C10-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_C10.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_C10.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_B_L0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c39170:coupon_v5k_B_L0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_L0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_L0.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_B_L10.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c105e0:coupon_v5k_B_L10-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_L10.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_L10.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_M_C0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_C0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_C0.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bfafc0:coupon_v5k_M_C0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_M_C05.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_C05.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_C05.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c15100:coupon_v5k_M_C05-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_M_L0.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_L0.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_L0.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf9a80:coupon_v5k_M_L0-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_M_L05.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c38b60:coupon_v5k_M_L05-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_L05.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_L05.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_direct_node_release.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_direct_node_release.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_direct_node_release.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf9a80:coupon_v5k_direct_node_release-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_inventory_h00.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c105e0:coupon_v5k_inventory_h00-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_inventory_h00.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_inventory_h00.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_kinematic_box.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bef840:coupon_v5k_kinematic_box-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cpu.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c211d0:coupon_v5k_kinematic_box_cpu-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cpu.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cpu.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cuda.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c19d10:coupon_v5k_kinematic_box_cuda-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cuda.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cuda.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5l_DC0_baseline.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c38b60:coupon_v5l_DC0_baseline-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_DC0_baseline.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5l_DC0_baseline.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5l_DC1_current_zero.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bf9a80:coupon_v5l_DC1_current_zero-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_DC1_current_zero.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5l_DC1_current_zero.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5l_DC2_current_settling.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c38b60:coupon_v5l_DC2_current_settling-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_DC2_current_settling.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5l_DC2_current_settling.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5l_free_attempt1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_free_attempt1.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5l_free_attempt1.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf9a80:coupon_v5l_free_attempt1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5l_free_attempt2.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_free_attempt2.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5l_free_attempt2.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c1c770:coupon_v5l_free_attempt2-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/coupon_v5l_free_attempt3.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_free_attempt3.usd",
+          "realPath": "assets/hybrid_finger/usd/coupon_v5l_free_attempt3.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bf9a80:coupon_v5l_free_attempt3-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/prismatic_v5m_G00.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c1cdf0:prismatic_v5m_G00-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G00.usd",
+          "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G00.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/prismatic_v5m_G01_passive_prismatic.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7bfe790:prismatic_v5m_G01_passive_prismatic-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G01_passive_prismatic.usd",
+          "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G01_passive_prismatic.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/prismatic_v5m_G02_official_constant_drive.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c0f210:prismatic_v5m_G02_official_constant_drive-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G02_official_constant_drive.usd",
+          "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G02_official_constant_drive.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/prismatic_v5m_G03_runtime_target_drive.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G03_runtime_target_drive.usd",
+          "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G03_runtime_target_drive.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c1bbf0:prismatic_v5m_G03_runtime_target_drive-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/prismatic_v5m_G04_project_plate.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c12680:prismatic_v5m_G04_project_plate-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G04_project_plate.usd",
+          "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G04_project_plate.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/runtime_validation_v5_U1_gravity.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c36fc0:runtime_validation_v5_U1_gravity-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/runtime_validation_v5_U1_gravity.usd",
+          "realPath": "assets/hybrid_finger/usd/runtime_validation_v5_U1_gravity.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/runtime_validation_v5_U2_gravity.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/runtime_validation_v5_U2_gravity.usd",
+          "realPath": "assets/hybrid_finger/usd/runtime_validation_v5_U2_gravity.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c32da0:runtime_validation_v5_U2_gravity-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/single_dof_torque_calibration_v5_U1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/single_dof_torque_calibration_v5_U1.usd",
+          "realPath": "assets/hybrid_finger/usd/single_dof_torque_calibration_v5_U1.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7bfe790:single_dof_torque_calibration_v5_U1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c07b80:soft_hard_bending_with_silicone_real_torque_v1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_contact_only_static_smoke_updated.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c014d0:soft_hard_contact_only_static_smoke_updated-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_contact_only_static_smoke_updated.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_contact_only_static_smoke_updated.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c32da0:soft_hard_geometry-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c268f0:soft_hard_rigid_bending_sim_v1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c32da0:soft_hard_silicone_material_v1-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_u1_mm_corrected_v4.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_u1_mm_corrected_v4.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_u1_mm_corrected_v4.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x7f2144048380:soft_hard_u1_mm_corrected_v4-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_u1_pla_rigid_v5b.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_u1_pla_rigid_v5b.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_u1_pla_rigid_v5b.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c53770:soft_hard_u1_pla_rigid_v5b-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c36120:soft_hard_visual-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/timing_validation_v4.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x5596f7c2b9f0:timing_validation_v4-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/timing_validation_v4.usd",
+          "realPath": "assets/hybrid_finger/usd/timing_validation_v4.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/u1_mm_coupon_v4.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "anon:0x7f22c8048e00:u1_mm_coupon_v4-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/u1_mm_coupon_v4.usd",
+          "realPath": "assets/hybrid_finger/usd/u1_mm_coupon_v4.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "assets/hybrid_finger/usd/u2_si_coupon_v4.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/u2_si_coupon_v4.usd",
+          "realPath": "assets/hybrid_finger/usd/u2_si_coupon_v4.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x5596f7c59c30:u2_si_coupon_v4-session.usda",
+          "realPath": "",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    },
+    {
+      "usd": "results/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
+      "opened": true,
+      "layers": [
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "anon:0x7f22c8048e00:single_finger_bend_torque_scene_rigid_fallback-session.usda",
+          "realPath": "",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/results/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
+          "realPath": "results/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
+          "sublayers": []
+        },
+        {
+          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "sublayers": []
+        }
+      ],
+      "dependencies": [],
+      "errors": []
+    }
+  ]
+}

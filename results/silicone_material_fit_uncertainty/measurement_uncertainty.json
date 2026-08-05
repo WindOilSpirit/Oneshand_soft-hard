@@ -1,0 +1,40 @@
+{
+  "specimen_cross_section_cm2": 0.18,
+  "specimen_cross_section_m2": 1.8e-05,
+  "load_cell_capacity_n": 1000.0,
+  "small_load_max_error_n": 0.25,
+  "stress_uncertainty_pa": 13888.888888888889,
+  "stress_uncertainty_note": "Worst-case estimate from paper/instrument small-load specification; not per-sample random noise.",
+  "first_true_strain": 0.04361,
+  "first_true_stress_pa": -1358.24167666667,
+  "first_positive_monotonic_index": 1,
+  "first_positive_monotonic_true_strain": 0.06574,
+  "first_positive_monotonic_true_stress_pa": 436.399656666667,
+  "zeroing_sensitivity": {
+    "lambda_1.10": {
+      "min_E_pa": 11378.636583008118,
+      "max_E_pa": 52462.13449995009,
+      "max_over_min": 4.610581779041309,
+      "low_confidence_due_to_offset_and_measurement_resolution": true
+    },
+    "lambda_1.20": {
+      "min_E_pa": 19056.27047045922,
+      "max_E_pa": 36302.71068603031,
+      "max_over_min": 1.9050270483044567,
+      "low_confidence_due_to_offset_and_measurement_resolution": true
+    },
+    "lambda_1.30": {
+      "min_E_pa": 19923.168228743176,
+      "max_E_pa": 32714.586464491957,
+      "max_over_min": 1.642037355147892,
+      "low_confidence_due_to_offset_and_measurement_resolution": true
+    },
+    "lambda_1.50": {
+      "min_E_pa": 20310.196478504422,
+      "max_E_pa": 28087.57263435712,
+      "max_over_min": 1.3829296365539343,
+      "low_confidence_due_to_offset_and_measurement_resolution": true
+    }
+  },
+  "raw_low_strain_E_19923_status": "low_confidence_due_to_offset_and_measurement_resolution"
+}

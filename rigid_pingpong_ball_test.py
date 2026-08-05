@@ -156,7 +156,7 @@ def main():
         min_z = float(initial_pose[2])
         max_abs_position = max(abs(v) for v in initial_position)
         max_speed = 0.0
-        report_interval = 10
+        log_interval = 10
         total_steps = 360
 
         def sample(step):
@@ -187,9 +187,9 @@ def main():
             min_z = min(min_z, pose[2])
             max_abs_position = max(max_abs_position, *(abs(v) for v in pose))
             max_speed = max(max_speed, vector_norm(lin_vel))
-            if step % report_interval == 0:
-                row = sample(step)
-                rows.append(row)
+            row = sample(step)
+            rows.append(row)
+            if step % log_interval == 0:
                 log(
                     "sample step={step} t={simulation_time:.6f} pos=({x:.6f},{y:.6f},{z:.6f}) "
                     "vel=({vx:.6f},{vy:.6f},{vz:.6f}) ang=({wx:.6f},{wy:.6f},{wz:.6f})".format(**row)

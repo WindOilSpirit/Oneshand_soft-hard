@@ -1,0 +1,182 @@
+schema:
+  name: torque_logging_fields
+  version: 1
+  row_granularity: one_row_per_physics_step
+  no_placeholder_results: true
+  require_dof_name_index_mapping: true
+
+metadata_required:
+  - experiment_id
+  - case_id
+  - isaac_sim_version
+  - metersPerUnit
+  - kilogramsPerUnit
+  - gravityMagnitude
+  - physics_dt_s
+  - physics_frequency_Hz
+  - solver_settings
+  - rigid_body_mass_sources
+  - rigid_body_inertia_sources
+  - torque_api_calibration_report
+  - dof_name_to_index
+  - dof_index_to_name
+  - joint_axis_world_or_local_definition
+
+fields:
+  - name: physics_step
+    unit: count
+    required: true
+  - name: simulation_time_s
+    unit: s
+    required: true
+  - name: target_theta1_rad
+    unit: rad
+    required: true
+  - name: target_theta2_rad
+    unit: rad
+    required: true
+  - name: target_theta3_rad
+    unit: rad
+    required: true
+  - name: actual_theta1_rad
+    unit: rad
+    required: true
+  - name: actual_theta2_rad
+    unit: rad
+    required: true
+  - name: actual_theta3_rad
+    unit: rad
+    required: true
+  - name: theta1_velocity_rad_s
+    unit: rad/s
+    required: true
+  - name: theta2_velocity_rad_s
+    unit: rad/s
+    required: true
+  - name: theta3_velocity_rad_s
+    unit: rad/s
+    required: true
+  - name: theta1_acceleration_rad_s2
+    unit: rad/s^2
+    required: true
+  - name: theta2_acceleration_rad_s2
+    unit: rad/s^2
+    required: true
+  - name: theta3_acceleration_rad_s2
+    unit: rad/s^2
+    required: true
+  - name: projected_joint_force_theta1
+    unit: calibrated_N_m
+    source: Articulation.get_dof_projected_joint_forces
+    required: true
+  - name: projected_joint_force_theta2
+    unit: calibrated_N_m
+    source: Articulation.get_dof_projected_joint_forces
+    required: true
+  - name: projected_joint_force_theta3
+    unit: calibrated_N_m
+    source: Articulation.get_dof_projected_joint_forces
+    required: true
+  - name: incoming_joint_force_xyz
+    unit: calibrated_N
+    required: true
+  - name: incoming_joint_torque_xyz
+    unit: calibrated_N_m
+    required: true
+  - name: incoming_joint_torque_projected_to_axis
+    unit: calibrated_N_m
+    required: true
+  - name: effort_sensor_theta1
+    unit: calibrated_N_m
+    source: EffortSensor
+    required: true
+  - name: effort_sensor_theta2
+    unit: calibrated_N_m
+    source: EffortSensor
+    required: true
+  - name: effort_sensor_theta3
+    unit: calibrated_N_m
+    source: EffortSensor
+    required: true
+  - name: drive_stiffness
+    unit: Isaac_Sim_drive_unit
+    required: true
+  - name: drive_damping
+    unit: Isaac_Sim_drive_unit
+    required: true
+  - name: drive_max_force
+    unit: Isaac_Sim_drive_unit
+    required: true
+  - name: drive_target_position
+    unit: rad_or_deg_as_api_readback_declares
+    required: true
+  - name: drive_target_velocity
+    unit: rad/s_or_deg/s_as_api_readback_declares
+    required: true
+  - name: silicone_max_node_displacement
+    unit: mm
+    required: true
+  - name: silicone_mean_node_speed
+    unit: mm/s
+    required: true
+  - name: silicone_max_node_speed
+    unit: mm/s
+    required: true
+  - name: minimum_silicone_rigid_gap
+    unit: mm
+    required: true
+  - name: maximum_penetration
+    unit: mm
+    required: true
+  - name: attachment_max_position_error
+    unit: mm
+    required: true
+  - name: attachment_mean_position_error
+    unit: mm
+    required: true
+  - name: contact_case_id
+    unit: label
+    required: true
+  - name: trajectory_phase
+    unit: label
+    allowed_values:
+      - initialization
+      - settling
+      - acceleration
+      - constant_or_mid_motion
+      - deceleration
+      - target_hold
+      - return_acceleration
+      - return_motion
+      - return_hold
+    required: true
+  - name: steady_state_flag
+    unit: boolean
+    required: true
+  - name: all_values_finite
+    unit: boolean
+    required: true
+
+derived_fields:
+  - name: theta1_acceleration_rad_s2
+    method: exact_step_finite_difference_or_validated_sensor
+  - name: theta2_acceleration_rad_s2
+    method: exact_step_finite_difference_or_validated_sensor
+  - name: theta3_acceleration_rad_s2
+    method: exact_step_finite_difference_or_validated_sensor
+  - name: delta_tau_silicone
+    method: matched_actual_angle_or_strictly_synchronized_phase_subtraction
+  - name: delta_tau_attachment
+    method: tau_R1_minus_tau_R0
+  - name: delta_tau_part1_contact
+    method: tau_R2_minus_tau_R1
+  - name: delta_tau_remaining_contact
+    method: tau_R3_minus_tau_R2
+
+invalid_data_policy:
+  startup_peak_first_motion_frame: exclude_from_quasi_static_results
+  legacy_29p75_Nm_peak: invalid_do_not_use
+  unsynchronized_csv_row_subtraction: forbidden
+  uncalibrated_torque_channel_as_primary_result: forbidden
+  fabricated_or_placeholder_values: forbidden
+

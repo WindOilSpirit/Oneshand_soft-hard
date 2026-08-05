@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "Instance's physics tensor entity is not valid. Play the simulation/timeline to re-initialize it",
+  "traceback": "Traceback (most recent call last):\n  File \"scripts/run_rigid_finger_bend_render.py\", line 558, in main\n    summary, rows = run(app)\n                    ^^^^^^^^\n  File \"scripts/run_rigid_finger_bend_render.py\", line 455, in run\n    pos = np.asarray(art.get_dof_positions().numpy(), dtype=float).reshape(-1)\n                     ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/exts/isaacsim.core.experimental.prims/isaacsim/core/experimental/prims/impl/articulation.py\", line 1987, in get_dof_positions\n    assert self.is_physics_tensor_entity_valid(), _MSG_PHYSICS_TENSOR_ENTITY_NOT_VALID\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Instance's physics tensor entity is not valid. Play the simulation/timeline to re-initialize it\n"
+}

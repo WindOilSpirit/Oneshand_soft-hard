@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "usd": "assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
+  "silicone_enabled": false,
+  "full_grasp_experiment_run": false,
+  "same_direction_as_render_animation": true,
+  "physics_dt": 0.008333333333333333,
+  "duration_s": 3.0,
+  "settle_s": 0.5,
+  "wall_time_s": 4.111026048660278,
+  "joint_count": 3,
+  "max_joint_position_error_rad": 0.0,
+  "drive_effort_readback": "not_available_from_public_api",
+  "collisions_enabled": false,
+  "gravity_enabled": false,
+  "drive_mode": "kinematic_rigid_trajectory",
+  "validated_for_silicone_trajectory_reuse": true
+}

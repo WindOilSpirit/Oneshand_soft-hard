@@ -1,0 +1,9 @@
+node_index,target_x,target_y,target_z,raw_flag,dynamic_or_kinematic_flag
+0,0.0,0.0,0.0,0.0,kinematic
+1,0.0,0.0,0.0,0.0,kinematic
+2,0.0,0.0,0.0,0.0,kinematic
+3,0.0,0.0,0.0,0.0,kinematic
+4,0.0,0.0,0.0,0.0,kinematic
+5,0.0,0.0,0.0,0.0,kinematic
+6,0.0,0.0,0.0,0.0,kinematic
+7,0.0,0.0,0.0,0.0,kinematic

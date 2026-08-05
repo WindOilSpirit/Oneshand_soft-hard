@@ -1,0 +1,28 @@
+prim_path,attribute_name,raw_authored_value,physical_dimension,conversion_formula,converted_SI_value,expected_SI_value,ratio_to_expected,source_file,source_line,status
+stage,metersPerUnit,0.001,length scale,L,0.001,0.001,1.0,run_bending_with_silicone_real_torque_v1.py,453,confirmed
+stage,kilogramsPerUnit,1.0,mass scale,M,1.0,1.0,1.0,missing_authoring,,must_author_explicitly
+geometry,length,x_stage,length,length_SI = length_stage * L,,,,USD geometry,,formula
+xform,translation,x_stage,length,translation_SI = translation_stage * L,,,,USD xformOps,,formula
+joint,localPos0/localPos1,x_stage,length,localPos_SI = localPos_stage * L,,,,USD joint attrs,,formula
+linear_joint,lowerLimit/upperLimit,x_stage,length,limit_SI = limit_stage * L,,,,USD joint attrs,,formula
+collider,contactOffset,0.0001,length,contactOffset_SI = raw * L,1.0000000000000001e-07,,,run_bending_with_silicone_real_torque_v1.py,487,old_value_invalid_for_new_runs
+collider,restOffset,0.0,length,restOffset_SI = raw * L,0.0,,,run_bending_with_silicone_real_torque_v1.py,488,old_value
+clearance,minimum_clearance,c_stage,length,clearance_stage = clearance_SI / L,,,,v4 design,,formula
+/World/PhysicsScene,gravityMagnitude,9810.0,acceleration,gravity_stage = gravity_SI / L,9.81,9.81,1.0,v4,,u1_target
+rigid,mass,m_stage,mass,mass_SI = raw * M,,,,MassAPI,,formula
+rigid,centerOfMass,x_stage,length,COM_SI = raw * L,,,,MassAPI,,formula
+rigid,diagonalInertia,I_stage,inertia,inertia_SI = raw * M * L^2,,,,MassAPI,,formula
+/World/Materials/Ecoflex,density,1.04e-06,density,density_stage = density_SI * L^3 / M,1040.0,1040.0,1.0,v4,,u1_target
+/World/Materials/Ecoflex,youngsModulus,55.0,pressure,youngs_stage = youngs_SI * L / M,55000.0,55000.0,1.0,v4,,u1_target
+/World/Materials/Ecoflex,elasticityDamping,0.1,schema-defined damping,schema-defined; held at baseline pending runtime validation,0.1,0.1,1.0,material_readback,,not_scaled
+material,rigid dynamic friction,0.8,dimensionless,unchanged,0.8,0.8,1.0,v4,,dimensionless
+material,deformable dynamic friction,0.8,dimensionless,unchanged,0.8,0.8,1.0,v4,,dimensionless
+drive,linear stiffness,k_stage,force/length,k_stage = k_SI / M,,,,dimension table,,formula
+drive,angular stiffness,k_stage,torque/radian,angular_stiffness_stage = angular_stiffness_SI / (M * L^2),,,,dimension table,,formula
+drive,linear damping,c_stage,force/(length/s),linear_damping_stage = damping_SI / M,,,,dimension table,,formula
+drive,angular damping,c_stage,torque/(rad/s),angular_damping_stage = damping_SI / (M * L^2),,,,dimension table,,formula
+drive,force limit,F_stage,force,force_stage = force_SI / (M * L),,,,dimension table,,formula
+drive,torque/maxForce limit,tau_stage,torque,torque_stage = torque_SI / (M * L^2),,,,dimension table,,formula
+solver,maximum depenetration velocity,v_stage,velocity,velocity_stage = velocity_SI / L,,,,dimension table,,formula
+state,linear velocity,v_stage,velocity,velocity_SI = velocity_stage * L,,,,runtime,,formula
+state,angular velocity,w,angular velocity,angular_velocity_SI = raw,,,,runtime,,radian_is_dimensionless

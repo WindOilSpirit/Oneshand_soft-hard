@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "experiment": "rigid_bending_torque_v1",
+  "baseline_drive_mode": "kinematic_rigid_trajectory",
+  "torque_source": "estimated_from_kinematic_inertia_not_measured_drive_torque",
+  "measured_physx_drive_torque_available": false,
+  "reason_measured_torque_unavailable": "validated baseline uses kinematic rigid transforms, not a torque-driven articulation",
+  "gravity_enabled": false,
+  "contacts_enabled": false,
+  "silicone_enabled": false,
+  "full_grasp_experiment_run": false,
+  "joint_summary": {
+    "theta1_part3_to_part4": {
+      "min_angle_rad": -0.523598775598,
+      "max_angle_rad": -0.0,
+      "max_abs_estimated_torque_Nm": 0.000318112985041,
+      "mean_abs_estimated_torque_Nm": 7.48501141274209e-06,
+      "effective_inertia_kg_m2": 0.00015188776209321082
+    },
+    "theta2_part2_to_part3": {
+      "min_angle_rad": -0.349065850399,
+      "max_angle_rad": -0.0,
+      "max_abs_estimated_torque_Nm": 6.63548250474e-05,
+      "mean_abs_estimated_torque_Nm": 1.5612900011156209e-06,
+      "effective_inertia_kg_m2": 4.752314281933989e-05
+    },
+    "theta3_part1_to_part2": {
+      "min_angle_rad": -0.349065850399,
+      "max_angle_rad": -0.0,
+      "max_abs_estimated_torque_Nm": 9.41859403886e-06,
+      "mean_abs_estimated_torque_Nm": 2.216139773849875e-07,
+      "effective_inertia_kg_m2": 6.745571092171604e-06
+    }
+  },
+  "interpretation": [
+    "Torque is a first-order inertial estimate: tau = I_eff * angular_acceleration.",
+    "Because the prescribed trajectory is mostly constant speed and has no gravity/contact/silicone, torque is near zero during the ramp and peaks at start/stop.",
+    "This result should not be used as final actuator torque for the future silicone-coupled simulation."
+  ]
+}

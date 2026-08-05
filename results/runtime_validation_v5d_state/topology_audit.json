@@ -1,0 +1,113 @@
+{
+  "tet_rows": [
+    {
+      "tet_index": 0,
+      "simulation_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "rest_indices": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "simulation_signed_volume": 500.00014204067975,
+      "rest_signed_volume": 500.0,
+      "indices_identical": true,
+      "orientation_identical": true
+    },
+    {
+      "tet_index": 1,
+      "simulation_indices": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "rest_indices": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "simulation_signed_volume": 500.0000990339052,
+      "rest_signed_volume": 500.0,
+      "indices_identical": true,
+      "orientation_identical": true
+    },
+    {
+      "tet_index": 2,
+      "simulation_indices": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "rest_indices": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "simulation_signed_volume": 1000.0002352327879,
+      "rest_signed_volume": 1000.0,
+      "indices_identical": true,
+      "orientation_identical": true
+    },
+    {
+      "tet_index": 3,
+      "simulation_indices": [
+        5,
+        1,
+        4,
+        6
+      ],
+      "rest_indices": [
+        5,
+        1,
+        4,
+        6
+      ],
+      "simulation_signed_volume": 500.00009356901114,
+      "rest_signed_volume": 500.0,
+      "indices_identical": true,
+      "orientation_identical": true
+    },
+    {
+      "tet_index": 4,
+      "simulation_indices": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "rest_indices": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "simulation_signed_volume": 500.0001222596757,
+      "rest_signed_volume": 500.0,
+      "indices_identical": true,
+      "orientation_identical": true
+    }
+  ],
+  "simulation_rest_indices_all_identical": true,
+  "simulation_rest_orientation_all_identical": true,
+  "simulation_rest_position_max_node_diff": 3.2249376813125255e-06,
+  "simulation_rest_com_diff": [
+    -1.4725350752087252e-06,
+    -1.4901161193847656e-08,
+    -6.365119276097175e-07
+  ],
+  "simulation_rest_difference_is_rigid_translation": true,
+  "stage_collision_api_on_coupon": true,
+  "all_nodes_dynamic": true,
+  "original_inverted_tets": [
+    3
+  ]
+}

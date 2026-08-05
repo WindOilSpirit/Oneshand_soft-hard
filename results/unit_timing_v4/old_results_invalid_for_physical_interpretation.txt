@@ -1,0 +1,3 @@
+invalid_for_physical_interpretation_due_to_unit_and_timestep_mismatch
+Applies to legacy theta2 torque/contact/render conclusions produced before unit_timing_v4.
+Old files are not deleted or modified.

@@ -1,0 +1,142 @@
+{
+  "status": "completed_surrogate_estimate",
+  "experiment": "bending_torque_with_silicone_surrogate_v1",
+  "same_forced_angle_trajectory_as_rigid_torque_v1": true,
+  "torque_source": "estimated_rigid_inertia_plus_silicone_beam_surrogate_not_measured_drive_torque",
+  "measured_physx_drive_torque_available": false,
+  "physx_volume_deformable_run": false,
+  "blocking_reason_for_true_deformable_torque": "no cooked silicone tetmesh or validated soft-hard attachment scene exists yet",
+  "full_grasp_experiment_run": false,
+  "material_parameters": {
+    "density": 1040.0,
+    "youngsModulus": 55000.0,
+    "poissonsRatio": 0.41999998688697815,
+    "staticFriction": 1.0,
+    "dynamicFriction": 0.800000011920929,
+    "elasticityDamping": 0.10000000149011612
+  },
+  "estimated_initial_values": [
+    "staticFriction",
+    "dynamicFriction",
+    "elasticityDamping"
+  ],
+  "silicone_geometry": {
+    "bbox_min_m": [
+      -0.013000001907348636,
+      -0.018918169021606444,
+      -0.013000000000000005
+    ],
+    "bbox_max_m": [
+      0.05470532035827638,
+      0.09293598747253418,
+      0.013000000000000005
+    ],
+    "bbox_dims_m": [
+      0.06770532226562502,
+      0.11185415649414063,
+      0.02600000000000001
+    ],
+    "bbox_volume_m3": 0.00019690116451682164,
+    "mesh_signed_volume_m3": 3.33881754837685e-05,
+    "effective_volume_m3": 3.33881754837685e-05,
+    "volume_source": "closed_mesh_signed_volume_abs",
+    "cross_section_area_m2": 0.0002984974052843312,
+    "second_moment_area_z_m4": 1.1402627406072582e-07
+  },
+  "rigid_reference": {
+    "status": "completed",
+    "experiment": "rigid_bending_torque_v1",
+    "baseline_drive_mode": "kinematic_rigid_trajectory",
+    "torque_source": "estimated_from_kinematic_inertia_not_measured_drive_torque",
+    "measured_physx_drive_torque_available": false,
+    "reason_measured_torque_unavailable": "validated baseline uses kinematic rigid transforms, not a torque-driven articulation",
+    "gravity_enabled": false,
+    "contacts_enabled": false,
+    "silicone_enabled": false,
+    "full_grasp_experiment_run": false,
+    "joint_summary": {
+      "theta1_part3_to_part4": {
+        "min_angle_rad": -0.523598775598,
+        "max_angle_rad": -0.0,
+        "max_abs_estimated_torque_Nm": 0.000318112985041,
+        "mean_abs_estimated_torque_Nm": 7.48501141274209e-06,
+        "effective_inertia_kg_m2": 0.00015188776209321082
+      },
+      "theta2_part2_to_part3": {
+        "min_angle_rad": -0.349065850399,
+        "max_angle_rad": -0.0,
+        "max_abs_estimated_torque_Nm": 6.63548250474e-05,
+        "mean_abs_estimated_torque_Nm": 1.5612900011156209e-06,
+        "effective_inertia_kg_m2": 4.752314281933989e-05
+      },
+      "theta3_part1_to_part2": {
+        "min_angle_rad": -0.349065850399,
+        "max_angle_rad": -0.0,
+        "max_abs_estimated_torque_Nm": 9.41859403886e-06,
+        "mean_abs_estimated_torque_Nm": 2.216139773849875e-07,
+        "effective_inertia_kg_m2": 6.745571092171604e-06
+      }
+    },
+    "interpretation": [
+      "Torque is a first-order inertial estimate: tau = I_eff * angular_acceleration.",
+      "Because the prescribed trajectory is mostly constant speed and has no gravity/contact/silicone, torque is near zero during the ramp and peaks at start/stop.",
+      "This result should not be used as final actuator torque for the future silicone-coupled simulation."
+    ]
+  },
+  "joint_summary": {
+    "theta1_part3_to_part4": {
+      "min_angle_rad": -0.523598775598,
+      "max_angle_rad": -0.0,
+      "max_abs_total_estimated_torque_Nm": 0.121779132238,
+      "max_abs_silicone_elastic_torque_Nm": 0.121778268824,
+      "max_abs_rigid_estimated_torque_Nm": 0.000318112985041,
+      "pivot_m": [
+        0.002390458714510199,
+        0.019622532379864006,
+        -3.464221954307956e-07
+      ],
+      "effective_segment_length_m": 0.02696475318079907,
+      "downstream_silicone_length_m": 0.07331345509267018,
+      "downstream_silicone_mass_kg": 0.022759231162295043,
+      "silicone_effective_inertia_kg_m2": 4.9469960727926064e-05,
+      "silicone_rotational_stiffness_Nm_per_rad": 0.2325793613347687,
+      "silicone_rotational_damping_Nm_s_per_rad_surrogate": 4.946996146508592e-06
+    },
+    "theta2_part2_to_part3": {
+      "min_angle_rad": -0.349065850399,
+      "max_angle_rad": -0.0,
+      "max_abs_total_estimated_torque_Nm": 0.093962671548,
+      "max_abs_silicone_elastic_torque_Nm": 0.0939624877135,
+      "max_abs_rigid_estimated_torque_Nm": 6.63548250474e-05,
+      "pivot_m": [
+        0.011922837902604054,
+        0.04658728556066308,
+        2.0872192862952943e-17
+      ],
+      "effective_segment_length_m": 0.023298098645815737,
+      "downstream_silicone_length_m": 0.0463487019118711,
+      "downstream_silicone_mass_kg": 0.014388365949350062,
+      "silicone_effective_inertia_kg_m2": 1.5799408224538875e-05,
+      "silicone_rotational_stiffness_Nm_per_rad": 0.26918269892664615,
+      "silicone_rotational_damping_Nm_s_per_rad_surrogate": 1.5799408459968404e-06
+    },
+    "theta3_part1_to_part2": {
+      "min_angle_rad": -0.349065850399,
+      "max_angle_rad": -0.0,
+      "max_abs_total_estimated_torque_Nm": 0.0949714137867,
+      "max_abs_silicone_elastic_torque_Nm": 0.0949713672344,
+      "max_abs_rigid_estimated_torque_Nm": 9.41859403886e-06,
+      "pivot_m": [
+        0.027498402321957882,
+        0.06988538420647881,
+        3.7525538232330294e-17
+      ],
+      "effective_segment_length_m": 0.02305060326605536,
+      "downstream_silicone_length_m": 0.02305060326605536,
+      "downstream_silicone_mass_kg": 0.007155767075762299,
+      "silicone_effective_inertia_kg_m2": 4.000868029925126e-06,
+      "silicone_rotational_stiffness_Nm_per_rad": 0.27207292585592924,
+      "silicone_rotational_damping_Nm_s_per_rad_surrogate": 4.0008680895427054e-07
+    }
+  }
+}

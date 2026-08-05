@@ -1,0 +1,87 @@
+source:
+  visual_usd: assets/hybrid_finger/usd/soft_hard_visual.usd
+  material_readback_json: results/silicone_material_v1/material_readback.json
+
+output:
+  usd: assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd
+  results_dir: results/bending_with_silicone_real_torque_v1
+  logs_dir: logs/bending_with_silicone_real_torque_v1
+
+simulation:
+  physics_dt: 0.002
+  settle_s: 0.5
+  duration_s: 3.0
+  gravity_enabled: false
+  use_gpu_dynamics: true
+  full_grasp_experiment_run: false
+
+drive:
+  stiffness: 2000000.0
+  damping: 200000.0
+  max_force: 100000000.0
+  targets_deg:
+    theta1_part3_to_part4: -30.0
+    theta2_part2_to_part3: -20.0
+    theta3_part1_to_part2: -20.0
+
+rigid_body:
+  base_mass_kg: 1.0
+  fixed_part_mass_kg: 1.0
+  moving_link_mass_kg: 0.2
+  fixed_diagonal_inertia: [0.001, 0.001, 0.001]
+  moving_diagonal_inertia: [0.001, 0.001, 0.001]
+
+parts:
+  base: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__part51_f9
+  part4: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__part41_f9
+  part3: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__part31_f9
+  part2: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__part21_f9
+  part1: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__part1_A1_eC
+  silicone: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__silicone_sheath1_aO
+  silicone_mesh: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__silicone_sheath1_aO/Mesh
+  silicone_deformable: /World/HybridFingerSilicone/SiliconeDeformable
+
+pingpong_ball:
+  enabled: true
+  prim_path: /World/FixedPingPongBall
+  radius_mm: 20.0
+  mass_kg: 0.0027
+  placement:
+    reference_part: base
+    direction_stage_units: [1.0, 0.0, 0.0]
+    center_offset_mm: 90.0
+    additional_offset_mm: [0.0, 70.0, 0.0]
+    note: placed along +X because theta2 negative bending moves the distal finger toward +X in the current stage
+
+attachments:
+  attach_to:
+    - part4
+    - part3
+    - part2
+    - part1
+  exclude_base: true
+  method: manual OmniPhysicsVtxXformAttachment sparse simulation vertices
+  manual_vertex_attachment:
+    max_vertices_per_part: 6
+    stiffness: 5000.0
+    damping: 20.0
+  mask_regions_stage_units:
+    base:
+      center: [0.0, 14.6380434, 0.0]
+      size: [34.0, 4.0, 24.0]
+    part4:
+      center: [0.0, 8.0, 0.0]
+      size: [34.0, 8.0, 24.0]
+    part3:
+      center: [5.0, 34.0, 0.0]
+      size: [38.0, 10.0, 22.0]
+    part2:
+      center: [19.0, 61.0, 0.0]
+      size: [42.0, 10.0, 22.0]
+    part1:
+      center: [36.0, 80.0, 0.0]
+      size: [40.0, 10.0, 22.0]
+
+measurement:
+  primary_effort: Articulation.get_dof_projected_joint_forces
+  secondary_commanded_effort: Articulation.get_dof_efforts

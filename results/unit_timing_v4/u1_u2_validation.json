@@ -1,0 +1,38 @@
+{
+  "T0_geometry_volume": {
+    "u1": 3.000000000000001e-06,
+    "u2": 2.999999798834331e-06,
+    "relative_error": 6.705522786418149e-08,
+    "status": "passed"
+  },
+  "T1_mass": {
+    "u1_expected_mass_kg": 0.0031200000000000012,
+    "u2_expected_mass_kg": 0.003119999790787704,
+    "relative_error": 6.705522796625983e-08,
+    "runtime_mass": "unavailable",
+    "status": "passed"
+  },
+  "T2_gravity_reaction": {
+    "status": "unavailable",
+    "reason": "runtime deformable coupon force readback not implemented; no fabricated reaction"
+  },
+  "T3_displacement_reaction": {
+    "status": "unavailable",
+    "reason": "runtime deformable coupon force readback not implemented; no fabricated force-displacement curve"
+  },
+  "T4_recovery": {
+    "status": "unavailable",
+    "reason": "runtime deformable coupon node validation not implemented"
+  },
+  "timing": {
+    "requested_dt": 0.002,
+    "runtime_dt": 0.002,
+    "timeStepsPerSecond": 500.0,
+    "timeline_timeCodesPerSecond": 500,
+    "authoritative_simulation_time": "runtime dt readback only; no articulation motion",
+    "physics_step_index": 8500,
+    "render_dt": "unavailable",
+    "velocity_integral_relative_error": 0.0,
+    "status": "passed"
+  }
+}

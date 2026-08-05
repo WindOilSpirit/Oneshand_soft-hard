@@ -1,0 +1,278 @@
+{
+  "exit_codes": {},
+  "DC0": {
+    "case": "DC0_baseline",
+    "helper_ok": true,
+    "appliedSchemas": [
+      "OmniPhysicsDeformableBodyAPI",
+      "OmniPhysicsBodyAPI",
+      "OmniPhysicsVolumeDeformableSimAPI",
+      "PhysicsCollisionAPI",
+      "MaterialBindingAPI"
+    ],
+    "collision_node_count": 8,
+    "collision_element_count": 5,
+    "simulation_element_count": 5,
+    "active_deformable_collider_count": 1,
+    "deformableBodyEnabled": {
+      "exists_on_prim": false,
+      "authored": false,
+      "composed": null
+    },
+    "collisionEnabled": {
+      "exists_on_prim": true,
+      "authored": false,
+      "composed": true
+    },
+    "first_velocity_change_step": 6,
+    "max_penetration_mm": 1.5114119052886963,
+    "max_relative_deformation_mm": 1.0786801442437903e-05,
+    "final_mean_velocity_mm_s": -14.86686110496521,
+    "all_finite": true,
+    "collided": true
+  },
+  "DC1": {
+    "case": "DC1_current_zero",
+    "helper_ok": true,
+    "appliedSchemas": [
+      "OmniPhysicsDeformableBodyAPI",
+      "OmniPhysicsBodyAPI",
+      "OmniPhysicsVolumeDeformableSimAPI",
+      "PhysicsCollisionAPI",
+      "MaterialBindingAPI",
+      "PhysxBaseDeformableBodyAPI"
+    ],
+    "collision_node_count": 8,
+    "collision_element_count": 5,
+    "simulation_element_count": 5,
+    "active_deformable_collider_count": 1,
+    "deformableBodyEnabled": {
+      "exists_on_prim": false,
+      "authored": false,
+      "composed": null
+    },
+    "collisionEnabled": {
+      "exists_on_prim": true,
+      "authored": false,
+      "composed": true
+    },
+    "first_velocity_change_step": null,
+    "max_penetration_mm": 4.000149488449097,
+    "max_relative_deformation_mm": 2.2222980828284235e-05,
+    "final_mean_velocity_mm_s": -49.999659061431885,
+    "all_finite": true,
+    "collided": false
+  },
+  "DC2": {
+    "case": "DC2_current_settling",
+    "helper_ok": true,
+    "appliedSchemas": [
+      "OmniPhysicsDeformableBodyAPI",
+      "OmniPhysicsBodyAPI",
+      "OmniPhysicsVolumeDeformableSimAPI",
+      "PhysicsCollisionAPI",
+      "MaterialBindingAPI",
+      "PhysxBaseDeformableBodyAPI"
+    ],
+    "collision_node_count": 8,
+    "collision_element_count": 5,
+    "simulation_element_count": 5,
+    "active_deformable_collider_count": 1,
+    "deformableBodyEnabled": {
+      "exists_on_prim": false,
+      "authored": false,
+      "composed": null
+    },
+    "collisionEnabled": {
+      "exists_on_prim": true,
+      "authored": false,
+      "composed": true
+    },
+    "first_velocity_change_step": null,
+    "max_penetration_mm": 4.000149488449097,
+    "max_relative_deformation_mm": 2.2222980828284235e-05,
+    "final_mean_velocity_mm_s": -49.999659061431885,
+    "all_finite": true,
+    "collided": false
+  },
+  "free_attempts": [
+    {
+      "case": "attempt1",
+      "drive_params": {
+        "stiffness": 40.0,
+        "damping": 1.0,
+        "max_force": 2.0
+      },
+      "error": "Failed to get rigid body transforms from backend",
+      "traceback": "Traceback (most recent call last):\n  File \"scripts/validate_damping_collision_and_prismatic_plate_v5l.py\", line 543, in run_prismatic_free\n    first = rigid_transform(rv).copy()\n            ^^^^^^^^^^^^^^^^^^^\n  File \"scripts/validate_damping_collision_and_prismatic_plate_v5l.py\", line 527, in rigid_transform\n    return npvalue(rv.get_transforms()).reshape(-1, 7)[0]\n                   ^^^^^^^^^^^^^^^^^^^\n  File \"/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/extscache/omni.physics.tensors-110.1.13+110.1.2.lx64.r.cp312.u7f4/omni/physics/tensors/api.py\", line 3305, in get_transforms\n    raise Exception(\"Failed to get rigid body transforms from backend\")\nException: Failed to get rigid body transforms from backend\n"
+    },
+    {
+      "case": "attempt2",
+      "mass_props": {
+        "volume_mm3": 3000.0,
+        "mass_kg": 0.0037500000000000003,
+        "Ixx_kg_mm2": 0.28250000000000003,
+        "Iyy_kg_mm2": 1.0625000000000002,
+        "Izz_kg_mm2": 0.7825000000000001
+      },
+      "joint_axis": "Y",
+      "joint_appliedSchemas": [
+        "PhysicsDriveAPI:linear"
+      ],
+      "drive_info": {
+        "drive_instance": "linear",
+        "targetPosition": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 0.0
+        },
+        "targetVelocity": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 0.0
+        },
+        "stiffness": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 120.0
+        },
+        "damping": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 1.0
+        },
+        "maxForce": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 2.0
+        }
+      },
+      "drive_params": {
+        "stiffness": 120.0,
+        "damping": 1.0,
+        "max_force": 2.0
+      },
+      "max_tracking_error_mm": 0.8,
+      "actual_total_displacement_mm": 0.0,
+      "return_residual_error_mm": 0.0,
+      "callback_count_total": 701,
+      "simulation_time_s": 1.402,
+      "all_finite": true,
+      "passed": false
+    },
+    {
+      "case": "attempt3",
+      "mass_props": {
+        "volume_mm3": 3000.0,
+        "mass_kg": 0.0037500000000000003,
+        "Ixx_kg_mm2": 0.28250000000000003,
+        "Iyy_kg_mm2": 1.0625000000000002,
+        "Izz_kg_mm2": 0.7825000000000001
+      },
+      "joint_axis": "Y",
+      "joint_appliedSchemas": [
+        "PhysicsJointStateAPI:linear",
+        "PhysicsDriveAPI:linear"
+      ],
+      "drive_info": {
+        "drive_instance": "linear",
+        "targetPosition": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 0.0
+        },
+        "targetVelocity": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 0.0
+        },
+        "stiffness": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 120.0
+        },
+        "damping": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 4.0
+        },
+        "maxForce": {
+          "exists_on_prim": true,
+          "authored": true,
+          "composed": 5.0
+        }
+      },
+      "drive_params": {
+        "stiffness": 120.0,
+        "damping": 4.0,
+        "max_force": 5.0
+      },
+      "max_tracking_error_mm": 0.8,
+      "actual_total_displacement_mm": 0.0,
+      "return_residual_error_mm": 0.0,
+      "callback_count_total": 701,
+      "simulation_time_s": 1.402,
+      "all_finite": true,
+      "passed": false
+    }
+  ],
+  "compression": null,
+  "free_selected": {
+    "case": "attempt3",
+    "mass_props": {
+      "volume_mm3": 3000.0,
+      "mass_kg": 0.0037500000000000003,
+      "Ixx_kg_mm2": 0.28250000000000003,
+      "Iyy_kg_mm2": 1.0625000000000002,
+      "Izz_kg_mm2": 0.7825000000000001
+    },
+    "joint_axis": "Y",
+    "joint_appliedSchemas": [
+      "PhysicsJointStateAPI:linear",
+      "PhysicsDriveAPI:linear"
+    ],
+    "drive_info": {
+      "drive_instance": "linear",
+      "targetPosition": {
+        "exists_on_prim": true,
+        "authored": true,
+        "composed": 0.0
+      },
+      "targetVelocity": {
+        "exists_on_prim": true,
+        "authored": true,
+        "composed": 0.0
+      },
+      "stiffness": {
+        "exists_on_prim": true,
+        "authored": true,
+        "composed": 120.0
+      },
+      "damping": {
+        "exists_on_prim": true,
+        "authored": true,
+        "composed": 4.0
+      },
+      "maxForce": {
+        "exists_on_prim": true,
+        "authored": true,
+        "composed": 5.0
+      }
+    },
+    "drive_params": {
+      "stiffness": 120.0,
+      "damping": 4.0,
+      "max_force": 5.0
+    },
+    "max_tracking_error_mm": 0.8,
+    "actual_total_displacement_mm": 0.0,
+    "return_residual_error_mm": 0.0,
+    "callback_count_total": 701,
+    "simulation_time_s": 1.402,
+    "all_finite": true,
+    "passed": false
+  },
+  "physxbase_breaks_collision": true,
+  "current_settling_contact_allowed": false,
+  "final_report": "results/runtime_validation_v5l/final_report.md"
+}

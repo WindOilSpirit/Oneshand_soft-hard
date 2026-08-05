@@ -1,0 +1,23 @@
+{
+  "source": "Toward a Common Framework and Database of Materials for Soft Robotics",
+  "material": "Ecoflex_00_10",
+  "units": "MPa source parameters converted to Pa",
+  "neo_hookean_formula": "sigma_true = mu*(lambda^2 - lambda^-1)",
+  "neo_hookean_E0_pa": 67920.00000000001,
+  "neo_hookean_sigma_lambda_1_pa": 0.0,
+  "ogden_energy_formula": "W=sum_i mu_i/alpha_i*(lambda_1^alpha_i + lambda_2^alpha_i + lambda_3^alpha_i - 3)",
+  "ogden_uniaxial_formula": "sigma_true=sum_i 2*mu_i*(lambda^(alpha_i-1)-lambda^(-(alpha_i/2+1)))",
+  "ogden_sigma_lambda_1_pa": 0.0,
+  "ogden_E0_pa": 76724.99999999971,
+  "old_ogden_2mu_over_alpha2_status": "invalid_for_source_parameter_convention",
+  "old_ogden_projection_pa_approx": 53073,
+  "raw_csv": "third_party/Soft-Robotics-Materials-Database/Tensile-Tests-Data/Ecoflex 00-10.csv",
+  "raw_columns": [
+    "Time (s)",
+    "True Strain",
+    "True Stress (MPa)",
+    "Engineering Strain",
+    "Engineering Stress (MPa)"
+  ],
+  "raw_stress_units": "MPa converted to Pa"
+}

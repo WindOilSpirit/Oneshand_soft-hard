@@ -1,0 +1,28 @@
+# API inventory
+
+## SimulationView
+
+create_deformable_material_view
+create_surface_deformable_body_view
+create_volume_deformable_body_view
+set_subspace_roots
+update_articulations_kinematic
+
+## VolumeDeformableBodyView
+
+collision_mesh_prim_paths
+count
+get_collision_nodal_positions
+get_rest_nodal_positions
+get_simulation_nodal_kinematic_targets
+get_simulation_nodal_positions
+get_simulation_nodal_velocities
+prim_paths
+set_simulation_nodal_kinematic_targets
+set_simulation_nodal_positions
+set_simulation_nodal_velocities
+simulation_mesh_prim_paths
+
+## View Creation Log
+
+{"attempt": 0, "stage_id": 9223002, "pattern": "/World/Coupon", "count": 1, "check": true, "status": "ok"}

@@ -1,0 +1,180 @@
+source:
+  material: Ecoflex_00_10
+  source_data_type: true_stress_true_strain
+  primary_reference: raw_experimental_data
+  secondary_reference: ogden_3_term_source_convention
+recommended:
+  youngs_modulus_pa: 19923.168228743176
+  poissons_ratio: 0.49
+debug:
+  youngs_modulus_pa: 19948.979807588636
+  poissons_ratio: 0.45
+candidate_sweep_pa:
+- 68000
+- 72000
+- 77000
+raw_data_range_fit:
+- range: range_10_percent
+  true_strain_min: 0.0
+  true_strain_max: 0.09531017980432493
+  n_points: 4
+  youngs_modulus_pa: 11378.636583008118
+  poissons_ratio: 0.49
+  fit_rmse: 1116.6168793145048
+  fit_nrmse: 0.8443022277134158
+  fit_max_abs_error: 1871.5281349959162
+  fit_max_relative_error: 1.3779051012401038
+  fit_r2: 0.24092488739315643
+  debug_youngs_modulus_pa: 11379.432059851319
+  debug_poissons_ratio: 0.45
+  debug_nrmse: 0.8443357738178917
+  candidate_errors:
+    '68000':
+      rmse: 3699.133868978535
+      nrmse: 2.797008556870517
+      max_abs_error: 4425.6987407678835
+      max_relative_error: 9.788211511552545
+      r2: -7.33060365132509
+    '72000':
+      rmse: 3937.364808620226
+      nrmse: 2.9771409879450146
+      max_abs_error: 4606.137391597366
+      max_relative_error: 10.422812188702695
+      r2: -8.438167623376296
+    '77000':
+      rmse: 4236.9175366871095
+      nrmse: 3.2036403722098887
+      max_abs_error: 4950.024494306426
+      max_relative_error: 11.216063035140381
+      r2: -9.928898645148024
+- range: range_20_percent
+  true_strain_min: 0.0
+  true_strain_max: 0.1823215567939546
+  n_points: 8
+  youngs_modulus_pa: 19056.27047045922
+  poissons_ratio: 0.49
+  fit_rmse: 885.0698883522275
+  fit_nrmse: 0.36211117113416397
+  fit_max_abs_error: 2217.8636100495155
+  fit_max_relative_error: 2.0232805361274564
+  fit_r2: 0.7409726967193189
+  debug_youngs_modulus_pa: 19066.625136995866
+  debug_poissons_ratio: 0.45
+  debug_nrmse: 0.36221338222272526
+  candidate_errors:
+    '68000':
+      rmse: 5918.141926522334
+      nrmse: 2.4213063082972597
+      max_abs_error: 8984.024233471704
+      max_relative_error: 9.788211511552545
+      r2: -10.58140276142064
+    '72000':
+      rmse: 6391.3935143632225
+      nrmse: 2.6149290820120146
+      max_abs_error: 9753.434817989648
+      max_relative_error: 10.422812188702695
+      r2: -12.507703787311817
+    '77000':
+      rmse: 6983.91179241007
+      nrmse: 2.8573477773100695
+      max_abs_error: 10715.198048637078
+      max_relative_error: 11.216063035140381
+      r2: -15.128274416373642
+- range: range_30_percent
+  true_strain_min: 0.0
+  true_strain_max: 0.26236426446749106
+  n_points: 13
+  youngs_modulus_pa: 19923.168228743176
+  poissons_ratio: 0.49
+  fit_rmse: 726.7227416605672
+  fit_nrmse: 0.1845354288031514
+  fit_max_abs_error: 2256.9690755274805
+  fit_max_relative_error: 2.160814012234192
+  fit_r2: 0.9052900709083556
+  debug_youngs_modulus_pa: 19948.979807588636
+  debug_poissons_ratio: 0.45
+  debug_nrmse: 0.18470019839604507
+  candidate_errors:
+    '68000':
+      rmse: 9368.146641133162
+      nrmse: 2.3788370150108307
+      max_abs_error: 15140.220162508584
+      max_relative_error: 9.788211511552545
+      r2: -14.73857362057926
+    '72000':
+      rmse: 10143.066672833374
+      nrmse: 2.575611096982166
+      max_abs_error: 16444.667103048305
+      max_relative_error: 10.422812188702695
+      r2: -17.45000847294666
+    '77000':
+      rmse: 11112.141455005343
+      nrmse: 2.821686553574869
+      max_abs_error: 18075.225778722954
+      max_relative_error: 11.216063035140381
+      r2: -21.143870448688627
+- range: range_50_percent
+  true_strain_min: 0.0
+  true_strain_max: 0.4054651081081644
+  n_points: 21
+  youngs_modulus_pa: 20310.196478504422
+  poissons_ratio: 0.49
+  fit_rmse: 588.6191899120181
+  fit_nrmse: 0.08894406681419505
+  fit_max_abs_error: 2274.4277893324343
+  fit_max_relative_error: 2.2222161095778734
+  fit_r2: 0.9739738032786778
+  debug_youngs_modulus_pa: 20366.053652442224
+  debug_poissons_ratio: 0.45
+  debug_nrmse: 0.08908665005701896
+  candidate_errors:
+    '68000':
+      rmse: 15488.807554164092
+      nrmse: 2.3404563724395353
+      max_abs_error: 27225.287299252024
+      max_relative_error: 9.788211511552545
+      r2: -17.02095666368673
+    '72000':
+      rmse: 16786.13331808327
+      nrmse: 2.5364904661343934
+      max_abs_error: 29492.127922737436
+      max_relative_error: 10.422812188702695
+      r2: -20.166215368719485
+    '77000':
+      rmse: 18407.962091335117
+      nrmse: 2.7815590083116506
+      max_abs_error: 32325.678702094203
+      max_relative_error: 11.216063035140381
+      r2: -24.453839266655272
+ogden_task_weighted_fallback:
+  youngs_modulus_pa: 50068.10717447893
+  poissons_ratio: 0.49
+  total_loss: 0.18909425107693936
+  modes:
+    compression:
+      rmse: 10088.342560735327
+      nrmse: 0.5437725469025697
+      max_abs_error: 20930.834602054318
+      max_relative_error: 0.5861894906749021
+      r2: 0.06809825871720421
+    shear:
+      rmse: 1298.7108749985828
+      nrmse: 0.35352832035688125
+      max_abs_error: 2368.296167119155
+      max_relative_error: 0.37692416864257433
+      r2: 0.512956629191421
+    tension:
+      rmse: 1458.025442558028
+      nrmse: 0.13702696278795598
+      max_abs_error: 1936.9108955427746
+      max_relative_error: 0.34039682804418947
+      r2: 0.9163192908368278
+  compression_extrapolated_from_hyperelastic_model: true
+  shear_extrapolated_from_hyperelastic_model: true
+diagnostics:
+  free_nu_status: nu_not_identifiable_from_isochoric_source_data
+limitations:
+- poisson ratio is not identifiable from the incompressible source data
+- compression response is extrapolated
+- shear response is extrapolated
+- final calibration requires a component-level ball indentation experiment

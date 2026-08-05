@@ -1,0 +1,120 @@
+{
+  "joint_inventory": {
+    "joint_prim_path": "/World/PrismaticJoint",
+    "joint_prim_type": "PhysicsPrismaticJoint",
+    "joint_enabled": {
+      "exists": true,
+      "authored": false,
+      "value": true
+    },
+    "excludeFromArticulation": {
+      "exists": true,
+      "authored": false,
+      "value": false
+    },
+    "axis": {
+      "exists": true,
+      "authored": true,
+      "value": "Y"
+    },
+    "lowerLimit": {
+      "exists": true,
+      "authored": true,
+      "value": -1.0
+    },
+    "upperLimit": {
+      "exists": true,
+      "authored": true,
+      "value": 1.0
+    },
+    "body0_targets": [
+      "/World/Anchor"
+    ],
+    "body1_targets": [
+      "/World/MovingBox"
+    ],
+    "localPos0": {
+      "exists": true,
+      "authored": true,
+      "value": "(0, 0, 0)"
+    },
+    "localPos1": {
+      "exists": true,
+      "authored": true,
+      "value": "(0, 0, 0)"
+    },
+    "localRot0": {
+      "exists": true,
+      "authored": true,
+      "value": "(1, 0, 0, 0)"
+    },
+    "localRot1": {
+      "exists": true,
+      "authored": true,
+      "value": "(1, 0, 0, 0)"
+    },
+    "breakForce": {
+      "exists": true,
+      "authored": false,
+      "value": Infinity
+    },
+    "breakTorque": {
+      "exists": true,
+      "authored": false,
+      "value": Infinity
+    },
+    "appliedSchemas": [
+      "PhysicsJointStateAPI:linear",
+      "PhysicsDriveAPI:linear"
+    ],
+    "drives": [
+      {
+        "instance_name": "linear",
+        "type": {
+          "exists": true,
+          "authored": true,
+          "value": "acceleration"
+        },
+        "stiffness": {
+          "exists": true,
+          "authored": true,
+          "value": 200.0
+        },
+        "damping": {
+          "exists": true,
+          "authored": true,
+          "value": 30.0
+        },
+        "maxForce": {
+          "exists": true,
+          "authored": true,
+          "value": 1000.0
+        },
+        "targetPosition": {
+          "exists": true,
+          "authored": true,
+          "value": 0.800000011920929
+        },
+        "targetVelocity": {
+          "exists": true,
+          "authored": true,
+          "value": 0.0
+        }
+      }
+    ],
+    "body0_exists": true,
+    "body1_exists": true
+  },
+  "final_joint_position": 0.7999308109283447,
+  "actual_y_displacement_mm": 0.7986655065324157,
+  "actual_total_displacement_mm": 0.7986655065324157,
+  "max_tracking_error_mm": 0.7987346956040711,
+  "return_residual_error_mm": 0.7999308109283447,
+  "max_constraint_error_xz_mm": 9.535916944969358e-08,
+  "max_rotation_error_rad": 0.0,
+  "first_target_change_step": null,
+  "first_motion_step": 1,
+  "all_finite": true,
+  "final_error_mm": -6.918907165531785e-05,
+  "passed": true
+}
