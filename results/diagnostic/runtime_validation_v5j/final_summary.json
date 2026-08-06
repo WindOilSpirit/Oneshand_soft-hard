@@ -1,0 +1,171 @@
+{
+  "case_exit_codes": {
+    "S0": 0,
+    "S10": 0,
+    "ED0": 0,
+    "ED01": 0,
+    "ED05": 0,
+    "plate": 0,
+    "direct": 0
+  },
+  "settling": {
+    "S0": {
+      "case": "S0",
+      "helper_ok": true,
+      "settlingDamping": 0.0,
+      "final_velocity": 2.6858301509946614e-05,
+      "fit_damping": 5.133555012534043,
+      "max_shape_error": 2.3843962335915537e-05,
+      "all_finite": true,
+      "exact_step_ok": false
+    },
+    "S10": {
+      "case": "S10",
+      "helper_ok": true,
+      "settlingDamping": 10.0,
+      "final_velocity": 2.6858301509946614e-05,
+      "fit_damping": 5.133555012534043,
+      "max_shape_error": 2.3843962335915537e-05,
+      "all_finite": true,
+      "exact_step_ok": false
+    }
+  },
+  "settling_validated": false,
+  "elasticity": {
+    "ED0": {
+      "case": "ED0",
+      "elasticityDamping": 0.0,
+      "helper_ok": true,
+      "material_audit": {
+        "material_binding": "/World/Materials/Ecoflex_ED0",
+        "material_prim": "/World/Materials/Ecoflex_ED0",
+        "applied_schemas": [
+          "OmniPhysicsDeformableMaterialAPI",
+          "OmniPhysicsBaseMaterialAPI"
+        ],
+        "density": 1.040000029206567e-06,
+        "youngsModulus": 55.0,
+        "poissonsRatio": 0.41999998688697815,
+        "elasticityDamping": 0.0
+      },
+      "first_zero": 0.004,
+      "first3_peaks": [
+        [
+          0.008,
+          0.21282196044921875
+        ],
+        [
+          0.016,
+          -0.14826726913452148
+        ],
+        [
+          0.022,
+          0.10491561889648438
+        ]
+      ],
+      "peak_count": 24,
+      "residual_0p5": 0.00017023086547851562,
+      "residual_1p0": 0.00017023086547851562,
+      "all_finite": true,
+      "has_negative_tet_volume": false
+    },
+    "ED01": {
+      "case": "ED01",
+      "elasticityDamping": 0.1,
+      "helper_ok": true,
+      "material_audit": {
+        "material_binding": "/World/Materials/Ecoflex_ED01",
+        "material_prim": "/World/Materials/Ecoflex_ED01",
+        "applied_schemas": [
+          "OmniPhysicsDeformableMaterialAPI",
+          "OmniPhysicsBaseMaterialAPI"
+        ],
+        "density": 1.040000029206567e-06,
+        "youngsModulus": 55.0,
+        "poissonsRatio": 0.41999998688697815,
+        "elasticityDamping": 0.10000000149011612
+      },
+      "first_zero": 0.004,
+      "first3_peaks": [
+        [
+          0.008,
+          0.21282196044921875
+        ],
+        [
+          0.016,
+          -0.14826726913452148
+        ],
+        [
+          0.022,
+          0.10491561889648438
+        ]
+      ],
+      "peak_count": 24,
+      "residual_0p5": 0.00017023086547851562,
+      "residual_1p0": 0.00017023086547851562,
+      "all_finite": true,
+      "has_negative_tet_volume": false
+    },
+    "ED05": {
+      "case": "ED05",
+      "elasticityDamping": 0.5,
+      "helper_ok": true,
+      "material_audit": {
+        "material_binding": "/World/Materials/Ecoflex_ED05",
+        "material_prim": "/World/Materials/Ecoflex_ED05",
+        "applied_schemas": [
+          "OmniPhysicsDeformableMaterialAPI",
+          "OmniPhysicsBaseMaterialAPI"
+        ],
+        "density": 1.040000029206567e-06,
+        "youngsModulus": 55.0,
+        "poissonsRatio": 0.41999998688697815,
+        "elasticityDamping": 0.5
+      },
+      "first_zero": 0.004,
+      "first3_peaks": [
+        [
+          0.008,
+          0.21282196044921875
+        ],
+        [
+          0.016,
+          -0.14826726913452148
+        ],
+        [
+          0.022,
+          0.10491561889648438
+        ]
+      ],
+      "peak_count": 24,
+      "residual_0p5": 0.00017023086547851562,
+      "residual_1p0": 0.00017023086547851562,
+      "all_finite": true,
+      "has_negative_tet_volume": false
+    }
+  },
+  "elasticity_curve_max_abs_diff": {
+    "ED0_vs_ED01": 0.0,
+    "ED0_vs_ED05": 0.0,
+    "ED01_vs_ED05": 0.0
+  },
+  "elasticity_monotonic": false,
+  "elasticity_demonstrated": false,
+  "plate": {
+    "case": "kinematic_plate",
+    "error": "Failed to set rigid body transforms in backend",
+    "traceback": "Traceback (most recent call last):\n  File \"scripts/validation/validate_damping_and_kinematic_plate_v5j.py\", line 468, in run_plate\n    set_rb_target(rb, base)\n  File \"scripts/validation/validate_damping_and_kinematic_plate_v5j.py\", line 446, in set_rb_target\n    rb.set_transforms(wp.array(np.asarray(xform, dtype=np.float32).reshape(1, 7), dtype=wp.float32, device=\"cuda\"), idx)\n  File \"/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/extscache/omni.physics.tensors-110.1.13+110.1.2.lx64.r.cp312.u7f4/omni/physics/tensors/api.py\", line 3424, in set_transforms\n    raise Exception(\"Failed to set rigid body transforms in backend\")\nException: Failed to set rigid body transforms in backend\n",
+    "passed": false
+  },
+  "direct_node": {
+    "case": "DN0_direct_node_control",
+    "helper_ok": true,
+    "max_length_shortening": 0.79998779296875,
+    "max_relative_node_deformation": 0.79998779296875,
+    "residual_displacement": -0.79998779296875,
+    "all_finite": true,
+    "negative_tet": false,
+    "passed": true
+  },
+  "final_report": "results/diagnostic/runtime_validation_v5j/final_report.md"
+}

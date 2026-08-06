@@ -1,5 +1,5 @@
 {
-  "build_root": "/root/autodl-tmp/hybrid_finger_sim",
+  "build_root": "PROJECT_ROOT",
   "usd_count": 89,
   "missing_count": 0,
   "missing": [],
@@ -9,7 +9,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/contact_torque_v3_unit_audit_source.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/contact_torque_v3_unit_audit_source.usd",
           "realPath": "assets/hybrid_finger/usd/contact_torque_v3_unit_audit_source.usd",
           "sublayers": []
         },
@@ -19,12 +19,12 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         }
@@ -37,7 +37,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m0p05.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m0p05.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m0p05.usd",
           "sublayers": []
         },
@@ -60,7 +60,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m50p0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m50p0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_free_translation_v5d_raw_m50p0.usd",
           "sublayers": []
         }
@@ -78,7 +78,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_1.usd",
           "sublayers": []
         }
@@ -91,7 +91,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_2.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_2.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_2.usd",
           "sublayers": []
         },
@@ -114,7 +114,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_3.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_impact_v5b_attempt_3.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_impact_v5b_attempt_3.usd",
           "sublayers": []
         }
@@ -127,7 +127,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_minimal_impact_v5d.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_minimal_impact_v5d.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_minimal_impact_v5d.usd",
           "sublayers": []
         },
@@ -150,7 +150,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_placement_v5c.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_placement_v5c.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_placement_v5c.usd",
           "sublayers": []
         }
@@ -168,7 +168,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
           "sublayers": []
         }
@@ -186,7 +186,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
           "sublayers": []
         }
@@ -204,7 +204,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
           "sublayers": []
         }
@@ -217,7 +217,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
           "sublayers": []
         },
@@ -235,7 +235,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
           "sublayers": []
         },
@@ -258,7 +258,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
           "sublayers": []
         }
@@ -271,7 +271,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5h_H00_official_rebuilt_custom_coupon.usd",
           "sublayers": []
         },
@@ -289,7 +289,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N00_alignment_probe.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N00_alignment_probe.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N00_alignment_probe.usd",
           "sublayers": []
         },
@@ -307,7 +307,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N00_schema.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N00_schema.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N00_schema.usd",
           "sublayers": []
         },
@@ -330,7 +330,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N01_alignment_probe.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N01_alignment_probe.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_alignment_probe.usd",
           "sublayers": []
         }
@@ -348,7 +348,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt1.usd",
           "sublayers": []
         }
@@ -366,7 +366,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt2.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt2.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N01_attempt2.usd",
           "sublayers": []
         }
@@ -379,7 +379,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N02_alignment_probe.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N02_alignment_probe.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_alignment_probe.usd",
           "sublayers": []
         },
@@ -397,7 +397,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt1.usd",
           "sublayers": []
         },
@@ -415,7 +415,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt2.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt2.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_plate_v5n_N02_attempt2.usd",
           "sublayers": []
         },
@@ -438,7 +438,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_state_lifecycle_v5d.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_state_lifecycle_v5d.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_state_lifecycle_v5d.usd",
           "sublayers": []
         }
@@ -451,7 +451,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd",
           "sublayers": []
         },
@@ -469,7 +469,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_outer_loop_audit.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_outer_loop_audit.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5e_outer_loop_audit.usd",
           "sublayers": []
         },
@@ -487,7 +487,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd",
           "sublayers": []
         },
@@ -505,7 +505,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd",
           "sublayers": []
         },
@@ -523,7 +523,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
           "sublayers": []
         },
@@ -541,7 +541,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion_probe.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion_probe.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion_probe.usd",
           "sublayers": []
         },
@@ -564,7 +564,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0.usd",
           "sublayers": []
         }
@@ -582,7 +582,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0_probe.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0_probe.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_0_probe.usd",
           "sublayers": []
         }
@@ -600,7 +600,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_1.usd",
           "sublayers": []
         }
@@ -613,7 +613,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_0.usd",
           "sublayers": []
         },
@@ -631,7 +631,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
           "sublayers": []
         },
@@ -649,7 +649,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_material_readback.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_material_readback.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_material_readback.usd",
           "sublayers": []
         },
@@ -667,7 +667,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_relaxation_D0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_relaxation_D0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D0.usd",
           "sublayers": []
         },
@@ -690,7 +690,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_relaxation_D1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_relaxation_D1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D1.usd",
           "sublayers": []
         }
@@ -703,7 +703,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_relaxation_D2.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_relaxation_D2.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_relaxation_D2.usd",
           "sublayers": []
         },
@@ -726,7 +726,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_slow_compression.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_slow_compression.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_slow_compression.usd",
           "sublayers": []
         }
@@ -739,7 +739,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_double.usd",
           "sublayers": []
         },
@@ -762,7 +762,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_half.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_half.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_half.usd",
           "sublayers": []
         }
@@ -780,7 +780,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_target.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5i_stiffness_E_target.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5i_stiffness_E_target.usd",
           "sublayers": []
         }
@@ -793,7 +793,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_ED0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_ED0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_ED0.usd",
           "sublayers": []
         },
@@ -811,7 +811,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_ED01.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_ED01.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_ED01.usd",
           "sublayers": []
         },
@@ -834,7 +834,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_ED05.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_ED05.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_ED05.usd",
           "sublayers": []
         }
@@ -852,7 +852,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_S0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_S0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_S0.usd",
           "sublayers": []
         }
@@ -865,7 +865,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_S10.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_S10.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_S10.usd",
           "sublayers": []
         },
@@ -888,7 +888,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_direct_node_control.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_direct_node_control.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_direct_node_control.usd",
           "sublayers": []
         }
@@ -901,7 +901,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5j_kinematic_plate.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5j_kinematic_plate.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5j_kinematic_plate.usd",
           "sublayers": []
         },
@@ -924,7 +924,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_C0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_B_C0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_C0.usd",
           "sublayers": []
         }
@@ -942,7 +942,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_C10.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_B_C10.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_C10.usd",
           "sublayers": []
         }
@@ -960,7 +960,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_L0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_B_L0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_L0.usd",
           "sublayers": []
         }
@@ -978,7 +978,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_B_L10.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_B_L10.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_B_L10.usd",
           "sublayers": []
         }
@@ -991,7 +991,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_C0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_M_C0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_C0.usd",
           "sublayers": []
         },
@@ -1009,7 +1009,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_C05.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_M_C05.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_C05.usd",
           "sublayers": []
         },
@@ -1027,7 +1027,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_L0.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_M_L0.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_L0.usd",
           "sublayers": []
         },
@@ -1050,7 +1050,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_M_L05.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_M_L05.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_M_L05.usd",
           "sublayers": []
         }
@@ -1063,7 +1063,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_direct_node_release.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_direct_node_release.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_direct_node_release.usd",
           "sublayers": []
         },
@@ -1086,7 +1086,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_inventory_h00.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_inventory_h00.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_inventory_h00.usd",
           "sublayers": []
         }
@@ -1099,7 +1099,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_kinematic_box.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_kinematic_box.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box.usd",
           "sublayers": []
         },
@@ -1122,7 +1122,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cpu.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cpu.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cpu.usd",
           "sublayers": []
         }
@@ -1140,7 +1140,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cuda.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cuda.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5k_kinematic_box_cuda.usd",
           "sublayers": []
         }
@@ -1158,7 +1158,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_DC0_baseline.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5l_DC0_baseline.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5l_DC0_baseline.usd",
           "sublayers": []
         }
@@ -1176,7 +1176,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_DC1_current_zero.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5l_DC1_current_zero.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5l_DC1_current_zero.usd",
           "sublayers": []
         }
@@ -1194,7 +1194,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_DC2_current_settling.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5l_DC2_current_settling.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5l_DC2_current_settling.usd",
           "sublayers": []
         }
@@ -1207,7 +1207,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_free_attempt1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5l_free_attempt1.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5l_free_attempt1.usd",
           "sublayers": []
         },
@@ -1225,7 +1225,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_free_attempt2.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5l_free_attempt2.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5l_free_attempt2.usd",
           "sublayers": []
         },
@@ -1243,7 +1243,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/coupon_v5l_free_attempt3.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5l_free_attempt3.usd",
           "realPath": "assets/hybrid_finger/usd/coupon_v5l_free_attempt3.usd",
           "sublayers": []
         },
@@ -1266,7 +1266,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G00.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/prismatic_v5m_G00.usd",
           "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G00.usd",
           "sublayers": []
         }
@@ -1284,7 +1284,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G01_passive_prismatic.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/prismatic_v5m_G01_passive_prismatic.usd",
           "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G01_passive_prismatic.usd",
           "sublayers": []
         }
@@ -1302,7 +1302,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G02_official_constant_drive.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/prismatic_v5m_G02_official_constant_drive.usd",
           "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G02_official_constant_drive.usd",
           "sublayers": []
         }
@@ -1315,7 +1315,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G03_runtime_target_drive.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/prismatic_v5m_G03_runtime_target_drive.usd",
           "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G03_runtime_target_drive.usd",
           "sublayers": []
         },
@@ -1338,7 +1338,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/prismatic_v5m_G04_project_plate.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/prismatic_v5m_G04_project_plate.usd",
           "realPath": "assets/hybrid_finger/usd/prismatic_v5m_G04_project_plate.usd",
           "sublayers": []
         }
@@ -1356,7 +1356,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/runtime_validation_v5_U1_gravity.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/runtime_validation_v5_U1_gravity.usd",
           "realPath": "assets/hybrid_finger/usd/runtime_validation_v5_U1_gravity.usd",
           "sublayers": []
         }
@@ -1369,7 +1369,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/runtime_validation_v5_U2_gravity.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/runtime_validation_v5_U2_gravity.usd",
           "realPath": "assets/hybrid_finger/usd/runtime_validation_v5_U2_gravity.usd",
           "sublayers": []
         },
@@ -1387,7 +1387,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/single_dof_torque_calibration_v5_U1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/single_dof_torque_calibration_v5_U1.usd",
           "realPath": "assets/hybrid_finger/usd/single_dof_torque_calibration_v5_U1.usd",
           "sublayers": []
         },
@@ -1405,12 +1405,12 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
@@ -1420,7 +1420,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }
@@ -1433,7 +1433,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
@@ -1443,12 +1443,12 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_contact_only_static_smoke_updated.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_contact_only_static_smoke_updated.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_contact_only_static_smoke_updated.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }
@@ -1461,7 +1461,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
@@ -1484,17 +1484,17 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }
@@ -1507,7 +1507,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
@@ -1517,7 +1517,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd",
           "sublayers": []
         }
@@ -1530,12 +1530,12 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_u1_mm_corrected_v4.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_u1_mm_corrected_v4.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_u1_mm_corrected_v4.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
@@ -1545,7 +1545,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }
@@ -1558,12 +1558,12 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_u1_pla_rigid_v5b.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_u1_pla_rigid_v5b.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_u1_pla_rigid_v5b.usd",
           "sublayers": []
         },
@@ -1573,7 +1573,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }
@@ -1591,12 +1591,12 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }
@@ -1614,7 +1614,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/timing_validation_v4.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/timing_validation_v4.usd",
           "realPath": "assets/hybrid_finger/usd/timing_validation_v4.usd",
           "sublayers": []
         }
@@ -1632,7 +1632,7 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/u1_mm_coupon_v4.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/u1_mm_coupon_v4.usd",
           "realPath": "assets/hybrid_finger/usd/u1_mm_coupon_v4.usd",
           "sublayers": []
         }
@@ -1645,7 +1645,7 @@
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/u2_si_coupon_v4.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/u2_si_coupon_v4.usd",
           "realPath": "assets/hybrid_finger/usd/u2_si_coupon_v4.usd",
           "sublayers": []
         },
@@ -1659,11 +1659,11 @@
       "errors": []
     },
     {
-      "usd": "results/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
+      "usd": "results/validated/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
       "opened": true,
       "layers": [
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_geometry.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_geometry.usd",
           "sublayers": []
         },
@@ -1673,12 +1673,12 @@
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/results/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
-          "realPath": "results/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
+          "identifier": "PROJECT_ROOT/results/validated/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
+          "realPath": "results/validated/single_finger_bend_torque/single_finger_bend_torque_scene_rigid_fallback.usd",
           "sublayers": []
         },
         {
-          "identifier": "/root/autodl-tmp/hybrid_finger_sim/assets/hybrid_finger/usd/soft_hard_visual.usd",
+          "identifier": "PROJECT_ROOT/assets/hybrid_finger/usd/soft_hard_visual.usd",
           "realPath": "assets/hybrid_finger/usd/soft_hard_visual.usd",
           "sublayers": []
         }

@@ -1,0 +1,43 @@
+# 中文说明：results/diagnostic/torque_debug_file_manifest
+
+力矩相关候选文件和依赖人工清单。
+
+操作上优先阅读报告和 summary，再根据 handoff/SCRIPT_ENTRYPOINTS.md 找到入口脚本；重新运行时应写入新的输出目录，避免覆盖交接结果。
+
+## 操作方法
+
+- 先阅读本目录中的 `final_report.md`、`final_summary.json` 或 `summary.json`，再决定是否重跑。
+- 重跑实验时建议输出到新的结果目录，避免覆盖当前交接记录。
+- 对 USD 文件只做打开和依赖检查；修改 USD 前先确认相对路径和引用关系。
+
+## 文件说明
+
+### `all_candidates.txt`
+
+纯文本日志或清单，记录 API、PhysX 输出、候选文件或历史说明。
+
+操作方法：直接阅读或用 rg 搜索关键字。
+
+### `code_dependency_map.md`
+
+Markdown 报告，记录实验目的、方法、结论、限制和后续注意事项；优先阅读。
+
+操作方法：用文本编辑器阅读；作为判断实验状态的首要依据。
+
+### `data_file_summary.csv`
+
+CSV 数值表，保存轨迹、对照矩阵、测量值或参数扫描摘要；适合用 pandas/表格软件查看。
+
+操作方法：用 pandas、LibreOffice 或文本工具查看；新仿真输出应写到新的结果目录，避免覆盖。
+
+### `missing_information.md`
+
+Markdown 报告，记录实验目的、方法、结论、限制和后续注意事项；优先阅读。
+
+操作方法：用文本编辑器阅读；作为判断实验状态的首要依据。
+
+### `required_files.md`
+
+Markdown 报告，记录实验目的、方法、结论、限制和后续注意事项；优先阅读。
+
+操作方法：用文本编辑器阅读；作为判断实验状态的首要依据。

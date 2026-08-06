@@ -1,0 +1,326 @@
+{
+  "old_tick_function": "app.update() / simulation_app.update() in scripts/calibrate_coupon_runtime_state_v5d.py",
+  "old_tick_avg_physics_steps": 8.4,
+  "old_5_tick_simulation_time": 0.08399999999999999,
+  "old_10_tick_estimated_simulation_time": 0.16799999999999998,
+  "linearDamping_readback": [
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:linearDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": ""
+    },
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:linearDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:linearDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd"
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:linearDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:linearDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd"
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:linearDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    }
+  ],
+  "settlingDamping_readback": [
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:settlingDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": 10.0,
+      "source_layer": ""
+    },
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:settlingDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:settlingDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd"
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:settlingDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:settlingDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd"
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:settlingDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    }
+  ],
+  "settlingThreshold_readback": [
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:settlingThreshold",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": 0.10000000149011612,
+      "source_layer": ""
+    },
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:settlingThreshold",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:settlingThreshold",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd"
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:settlingThreshold",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:settlingThreshold",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd"
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:settlingThreshold",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    }
+  ],
+  "sleepThreshold_readback": [
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:sleepThreshold",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": 0.05000000074505806,
+      "source_layer": ""
+    },
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableBody:sleepThreshold",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:sleepThreshold",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd"
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableBody:sleepThreshold",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:sleepThreshold",
+      "prim_path": "/World/Coupon",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd"
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableBody:sleepThreshold",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    }
+  ],
+  "elasticityDamping_readback": [
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableMaterial:elasticityDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "current_damping_case",
+      "attribute": "physxDeformableMaterial:elasticityDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": true,
+      "raw_value": 0.10000000149011612,
+      "fallback_value": null,
+      "effective_value": 0.10000000149011612,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_current_damping_case.usd"
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableMaterial:elasticityDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_case",
+      "attribute": "physxDeformableMaterial:elasticityDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_case.usd"
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableMaterial:elasticityDamping",
+      "prim_path": "/World/Coupon",
+      "is_authored": false,
+      "raw_value": "",
+      "fallback_value": null,
+      "effective_value": null,
+      "source_layer": ""
+    },
+    {
+      "case": "zero_damping_small_velocity_case",
+      "attribute": "physxDeformableMaterial:elasticityDamping",
+      "prim_path": "/World/Materials/Ecoflex_v5e",
+      "is_authored": true,
+      "raw_value": 0.0,
+      "fallback_value": null,
+      "effective_value": 0.0,
+      "source_layer": "PROJECT_ROOT/assets/hybrid_finger/usd/coupon_v5e_zero_damping_small_velocity_case.usd"
+    }
+  ],
+  "current_case_effective_damping": 10.104906063291708,
+  "zero_damping_10step_displacement_mm": -1.0000616249863015,
+  "zero_damping_final_velocity_stage_s": -50.00156831741333,
+  "zero_damping_post_step_callback_count": 10,
+  "zero_damping_step_callback_count": 10,
+  "zero_damping_simulation_time_delta": 0.02,
+  "raw_minus_0p05_10step_displacement_mm": -0.0010678842663764954,
+  "displacement_ratio_zero50_to_zero0p05": 936.4887717464674,
+  "free_translation_pass": true,
+  "final_report": "PROJECT_ROOT/results/validated/runtime_validation_v5e_exact_steps/final_report.md"
+}

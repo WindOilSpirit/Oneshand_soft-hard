@@ -1,5 +1,5 @@
 baseline_name: rigid_bending_sim_v1
-source_render_reference_script: scripts/render_soft_hard_bending_videos.py
+source_render_reference_script: scripts/experiments/render_soft_hard_bending_videos.py
 source_geometry_usd: assets/hybrid_finger/usd/soft_hard_visual.usd
 output_usd: assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd
 results_dir: results/rigid_bending_sim_v1

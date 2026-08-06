@@ -4,7 +4,7 @@ baseline:
   physics_audit_json: results/rigid_bending_sim_v1/rigid_baseline_physics_audit.json
 
 silicone:
-  material_readback_json: results/silicone_material_v1/material_readback.json
+  material_readback_json: results/diagnostic/silicone_material_v1/material_readback.json
   geometry_usd_for_bending_frame: assets/hybrid_finger/usd/soft_hard_rigid_bending_sim_v1.usd
   material_usd: assets/hybrid_finger/usd/soft_hard_silicone_material_v1.usd
   mesh_prim: /World/soft_hard_geometry/soft_hard_geometry/tn__aaa0ab9/tn__silicone_sheath1_aO/Mesh

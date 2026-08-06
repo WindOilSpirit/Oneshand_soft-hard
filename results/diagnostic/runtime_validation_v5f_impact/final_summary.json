@@ -1,0 +1,147 @@
+{
+  "status": "completed",
+  "baseline_free_motion_pass": true,
+  "effective_collision": false,
+  "first_success_attempt": null,
+  "baseline": {
+    "final_COM_displacement_along_axis_mm": -5.000150680541992,
+    "final_mean_velocity_along_axis_stage_s": -49.999659061431885,
+    "max_relative_node_shape_error_mm": 2.2222980828284235e-05,
+    "all_finite": true,
+    "min_signed_gap_mm": null,
+    "max_penetration_mm": null,
+    "first_close_step_gap_le_0p25mm": null,
+    "first_velocity_change_step_gt_5mm_s": null,
+    "pre_velocity_stage_s": -50.0,
+    "post_velocity_stage_s": -49.999659061431885,
+    "start_time": 0.02,
+    "end_time": 0.12,
+    "authoritative_time_delta": 0.09999999999999999,
+    "start_step_count": 10,
+    "end_step_count": 60,
+    "callback_count": 50,
+    "label": "baseline_free_motion",
+    "usd": "assets/hybrid_finger/usd/coupon_v5f_baseline_free_motion.usd",
+    "deformable_build_info": {
+      "deformable_ok": true,
+      "inverted_tets_repaired": [
+        3
+      ]
+    },
+    "gravityMagnitude": 0.0,
+    "upAxis": "Y",
+    "physics_dt": 0.002,
+    "timeStepsPerSecond": 500,
+    "dynamic_node_count": 8,
+    "kinematic_node_count": 0,
+    "simulation_node_count": 8,
+    "collision_node_count": 8,
+    "simulation_element_count": 5,
+    "collision_element_count": 5,
+    "active_deformable_collider_count": 1,
+    "plate_collision_api": false,
+    "plate_has_rigidbody_api": false,
+    "initial_actual_gap_mm": null,
+    "immediate_velocity_along_axis": -50.0,
+    "rigid_contactOffset": "not_applicable",
+    "rigid_restOffset": "not_applicable",
+    "deformable_contactOffset": "unavailable",
+    "deformable_restOffset": "unavailable",
+    "collision_edge_median_mm": 14.142136386268898,
+    "plate_center_mm": null,
+    "plate_AABB_min_mm": null,
+    "plate_AABB_max_mm": null,
+    "initial_collision_AABB_min_mm": [
+      -2.926707338701817e-06,
+      1.0,
+      -1.399996790496516e-06
+    ],
+    "initial_collision_AABB_max_mm": [
+      30.0,
+      11.0,
+      10.0
+    ],
+    "debug_images": {}
+  },
+  "selected_impact": {
+    "case": "A2_1",
+    "attempt": "contactOffset_3.5355340965672246",
+    "success": false,
+    "final_COM_displacement_along_axis_mm": -6.000135719776154,
+    "final_mean_velocity_along_axis_stage_s": -49.999659061431885,
+    "max_relative_node_shape_error_mm": 2.2222980828284235e-05,
+    "all_finite": true,
+    "min_signed_gap_mm": -4.000149726867676,
+    "max_penetration_mm": 4.000149726867676,
+    "first_close_step_gap_le_0p25mm": 18,
+    "first_velocity_change_step_gt_5mm_s": null,
+    "pre_velocity_stage_s": -50.0,
+    "post_velocity_stage_s": -49.999659061431885,
+    "start_time": 0.02,
+    "end_time": 0.14,
+    "authoritative_time_delta": 0.12000000000000001,
+    "start_step_count": 10,
+    "end_step_count": 70,
+    "callback_count": 60,
+    "label": "impact_attempt_2_offset_1",
+    "usd": "assets/hybrid_finger/usd/coupon_v5f_impact_attempt_2_offset_1.usd",
+    "deformable_build_info": {
+      "deformable_ok": true,
+      "inverted_tets_repaired": [
+        3
+      ]
+    },
+    "gravityMagnitude": 0.0,
+    "upAxis": "Y",
+    "physics_dt": 0.002,
+    "timeStepsPerSecond": 500,
+    "dynamic_node_count": 8,
+    "kinematic_node_count": 0,
+    "simulation_node_count": 8,
+    "collision_node_count": 8,
+    "simulation_element_count": 5,
+    "collision_element_count": 5,
+    "active_deformable_collider_count": 1,
+    "plate_collision_api": true,
+    "plate_has_rigidbody_api": false,
+    "initial_actual_gap_mm": 2.0,
+    "immediate_velocity_along_axis": -50.0,
+    "rigid_contactOffset": 3.535534143447876,
+    "rigid_restOffset": 0.0,
+    "deformable_contactOffset": 3.535534143447876,
+    "deformable_restOffset": 0.0,
+    "collision_edge_median_mm": 14.142136386268898,
+    "plate_center_mm": [
+      14.99999853664633,
+      -3.5,
+      4.999999300001605
+    ],
+    "plate_AABB_min_mm": [
+      -10.00000146335367,
+      -6.0,
+      -10.000000699998395
+    ],
+    "plate_AABB_max_mm": [
+      39.99999853664633,
+      -1.0,
+      19.999999300001605
+    ],
+    "initial_collision_AABB_min_mm": [
+      -2.926707338701817e-06,
+      1.0,
+      -1.399996790496516e-06
+    ],
+    "initial_collision_AABB_max_mm": [
+      30.0,
+      11.0,
+      10.0
+    ],
+    "debug_images": {
+      "initial_gap.png": "results/diagnostic/runtime_validation_v5f_impact/impact_attempt_2_offset_1/initial_gap.png",
+      "final_state.png": "results/diagnostic/runtime_validation_v5f_impact/impact_attempt_2_offset_1/final_state.png"
+    }
+  },
+  "theoretical_contact_step": 20,
+  "theoretical_contact_time_s": 0.04,
+  "final_report": "results/diagnostic/runtime_validation_v5f_impact/final_report.md"
+}

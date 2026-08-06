@@ -6,23 +6,23 @@
 
 ## 操作方法
 
-1. 进入项目根目录：`cd /root/autodl-tmp/hybrid_finger_sim`。
-2. 设置迁移根目录：`export HYBRID_FINGER_SIM_ROOT=/root/autodl-tmp/hybrid_finger_sim`。
+1. 进入项目根目录：`cd PROJECT_ROOT`。
+2. 设置迁移根目录：`export HYBRID_FINGER_SIM_ROOT=PROJECT_ROOT`。
 3. 使用 Isaac Sim 6.0.1 对应 Python 环境运行脚本。
 4. 首次接手建议先运行短基准，不要先运行完整硅胶弯曲、渲染、视频或参数扫描。
 
 ## 项目进度
 
-已验证的基础基准包括：单位与时间步、deformable 节点状态、精确物理步、刚体-可变形体碰撞注册矩阵、H00 official coupon 重建，以及 G00-G04 Prismatic Joint Drive。对应结果目录分别是 `results/unit_timing_v4`、`results/runtime_validation_v5d_state`、`results/runtime_validation_v5e_exact_steps`、`results/runtime_validation_v5g_collision_registration`、`results/runtime_validation_v5h_official_coupon_rebuild` 和 `results/runtime_validation_v5m`。
+已验证的基础基准包括：单位与时间步、deformable 节点状态、精确物理步、刚体-可变形体碰撞注册矩阵、H00 official coupon 重建，以及 G00-G04 Prismatic Joint Drive。对应结果目录分别是 `results/validated/unit_timing_v4`、`results/diagnostic/runtime_validation_v5d_state`、`results/validated/runtime_validation_v5e_exact_steps`、`results/validated/runtime_validation_v5g_collision_registration`、`results/validated/runtime_validation_v5h_official_coupon_rebuild` 和 `results/validated/runtime_validation_v5m`。
 
 仍未完成的部分包括：正确完整硅胶包覆、稳定软硬耦合、可信带硅胶力矩、同一次物理运行中的正确真实渲染，以及力矩 API 独立校准。`single_finger_bend_torque_with_silicone`、旧约 `29.75 N*m` 结果和 corrected visual gate 都不能作为成功物理结果使用。
 
 ## 首次仿真顺序
 
 1. 先读 `handoff/README_HANDOFF.md`、`handoff/SCRIPT_ENTRYPOINTS.md`、`handoff/VALIDATED_COMPONENTS.md` 和 `handoff/OPEN_PROBLEMS.md`。
-2. 做轻量 smoke test：`python scripts/validate_exact_physics_steps_v5e.py`。
-3. 验证 deformable coupon 基准：`python scripts/rebuild_custom_coupon_official_v5h.py`。
-4. 验证 prismatic drive 基准：`python scripts/validate_minimal_prismatic_drive_v5m.py --case G03`。
+2. 做轻量 smoke test：`python scripts/validation/validate_exact_physics_steps_v5e.py`。
+3. 验证 deformable coupon 基准：`python scripts/validation/rebuild_custom_coupon_official_v5h.py`。
+4. 验证 prismatic drive 基准：`python scripts/validation/validate_minimal_prismatic_drive_v5m.py --case G03`。
 5. 只有上述基准通过后，再基于 `runtime_validation_v5h_official_coupon_rebuild`、`runtime_validation_v5g_collision_registration` 和 `runtime_validation_v5l` 继续软硬耦合开发。
 
 ## 子目录

@@ -1,0 +1,377 @@
+{
+  "physics_scene_count": 1,
+  "physics_scenes": [
+    {
+      "scene_path": "/World/PhysicsScene",
+      "gravityMagnitude": 0.0,
+      "gravityDirection": "(0, -1, 0)",
+      "enableGPUDynamics": true,
+      "broadphaseType": "GPU",
+      "solverType": "TGS",
+      "timeStepsPerSecond": 500,
+      "simulationOwnerTargets": [],
+      "hasPhysxSceneAPI": true
+    }
+  ],
+  "schema": [
+    {
+      "prim_path": "/World/Coupon",
+      "prim_type": "TetMesh",
+      "applied_schemas": [
+        "OmniPhysicsDeformableBodyAPI",
+        "OmniPhysicsBodyAPI",
+        "OmniPhysicsVolumeDeformableSimAPI",
+        "PhysicsCollisionAPI",
+        "MaterialBindingAPI",
+        "PhysxBaseDeformableBodyAPI"
+      ],
+      "has_CollisionAPI": true,
+      "has_PhysxCollisionAPI": false,
+      "collisionEnabled": true,
+      "deformableBodyEnabled": true,
+      "kinematicEnabled": false,
+      "startsAsleep": false,
+      "contactOffset": "unavailable",
+      "restOffset": "unavailable",
+      "omniphysics_simulationOwner": [
+        "/World/PhysicsScene"
+      ],
+      "physics_simulationOwner": [],
+      "purpose": "default",
+      "visibility": "inherited",
+      "isTetMesh": true
+    },
+    {
+      "prim_path": "/World/BottomPlate_v5g",
+      "prim_type": "Cube",
+      "applied_schemas": [
+        "PhysicsCollisionAPI"
+      ],
+      "has_CollisionAPI": true,
+      "has_PhysxCollisionAPI": false,
+      "collisionEnabled": true,
+      "deformableBodyEnabled": "unavailable",
+      "kinematicEnabled": "unavailable",
+      "startsAsleep": "unavailable",
+      "contactOffset": "unavailable",
+      "restOffset": "unavailable",
+      "omniphysics_simulationOwner": [],
+      "physics_simulationOwner": [
+        "/World/PhysicsScene"
+      ],
+      "purpose": "default",
+      "visibility": "inherited",
+      "isTetMesh": false
+    }
+  ],
+  "filtering": {
+    "filters": [],
+    "ComputeCollisionGroupTable": "<pxr.UsdPhysics.CollisionGroupTable object at 0x7f7198f09080>",
+    "coupon_plate_collision_enabled_inferred": true
+  },
+  "material": {
+    "expected_volume_m3": 3e-06,
+    "expected_mass_kg": 0.00312,
+    "material_binding": "/World/Materials/Ecoflex_v5g",
+    "density": "unavailable",
+    "youngsModulus": "unavailable",
+    "poissonsRatio": "unavailable",
+    "elasticityDamping": 0.0,
+    "omniphysics_mass": 0.0,
+    "material_applied_schemas": [
+      "OmniPhysicsDeformableMaterialAPI",
+      "OmniPhysicsBaseMaterialAPI"
+    ]
+  },
+  "state_write_audit": [
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 247,
+      "call": "set_simulation_nodal_positions",
+      "function": "set_positions",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 255,
+      "call": "set_simulation_nodal_velocities",
+      "function": "set_velocities",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 266,
+      "call": "set_simulation_nodal_kinematic_targets",
+      "function": "set_all_dynamic",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 351,
+      "call": "set_all_dynamic",
+      "function": "prepare_runtime_state",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 353,
+      "call": "set_positions",
+      "function": "prepare_runtime_state",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 354,
+      "call": "set_all_dynamic",
+      "function": "prepare_runtime_state",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 355,
+      "call": "set_velocities",
+      "function": "prepare_runtime_state",
+      "inside_loop": false
+    },
+    {
+      "file": "scripts/experiments/run_minimal_coupon_plate_impact_v5f.py",
+      "line": 626,
+      "call": "set_velocities",
+      "function": "run_case",
+      "inside_loop": false
+    }
+  ],
+  "control_matrix": [
+    {
+      "case": "C00_official_deformable_official_plate",
+      "coupon_kind": "official",
+      "plate_kind": "official",
+      "explicit_mass": false,
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C00_official_deformable_official_plate.usd",
+      "deformable_build_ok": true,
+      "free_motion_baseline": "not_separate_for_this_case",
+      "initial_gap": 2.0,
+      "first_geometric_approach_step": 22,
+      "first_velocity_change_step": 6,
+      "minimum_gap": -1.5114113092422485,
+      "maximum_penetration": 1.5114113092422485,
+      "final_velocity": -14.86686110496521,
+      "maximum_relative_node_deformation": 1.0786801442437903e-05,
+      "all_finite": true,
+      "callback_count": 60,
+      "dynamic_nodes": 8,
+      "kinematic_nodes": 0,
+      "simulation_nodes": 8,
+      "collision_nodes": 8,
+      "simulation_elements": 5,
+      "collision_elements": 5,
+      "active_deformable_collider_count": 1,
+      "collision_edge_median": 14.142136633354841,
+      "scene_query": {
+        "available": true,
+        "hit_plate": false,
+        "raw": "{'hit': False}",
+        "methods": [
+          "raycast_all",
+          "raycast_any",
+          "raycast_closest"
+        ]
+      },
+      "collision_enabled_table_result": "inferred_true_no_filters",
+      "collision_success": true
+    },
+    {
+      "case": "C01_official_deformable_v5f_plate",
+      "coupon_kind": "official",
+      "plate_kind": "v5f",
+      "explicit_mass": false,
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C01_official_deformable_v5f_plate.usd",
+      "deformable_build_ok": true,
+      "free_motion_baseline": "not_separate_for_this_case",
+      "initial_gap": 2.0,
+      "first_geometric_approach_step": 22,
+      "first_velocity_change_step": 6,
+      "minimum_gap": -1.5114113092422485,
+      "maximum_penetration": 1.5114113092422485,
+      "final_velocity": -14.86686110496521,
+      "maximum_relative_node_deformation": 1.0786801442437903e-05,
+      "all_finite": true,
+      "callback_count": 60,
+      "dynamic_nodes": 8,
+      "kinematic_nodes": 0,
+      "simulation_nodes": 8,
+      "collision_nodes": 8,
+      "simulation_elements": 5,
+      "collision_elements": 5,
+      "active_deformable_collider_count": 1,
+      "collision_edge_median": 14.142136633354841,
+      "scene_query": {
+        "available": true,
+        "hit_plate": false,
+        "raw": "{'hit': False}",
+        "methods": [
+          "raycast_all",
+          "raycast_any",
+          "raycast_closest"
+        ]
+      },
+      "collision_enabled_table_result": "inferred_true_no_filters",
+      "collision_success": true
+    },
+    {
+      "case": "C10_custom_coupon_official_plate",
+      "coupon_kind": "custom",
+      "plate_kind": "official",
+      "explicit_mass": false,
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C10_custom_coupon_official_plate.usd",
+      "deformable_build_ok": true,
+      "free_motion_baseline": "not_separate_for_this_case",
+      "initial_gap": 2.0,
+      "first_geometric_approach_step": 18,
+      "first_velocity_change_step": null,
+      "minimum_gap": -4.000149726867676,
+      "maximum_penetration": 4.000149726867676,
+      "final_velocity": -49.999659061431885,
+      "maximum_relative_node_deformation": 2.2222980828284235e-05,
+      "all_finite": true,
+      "callback_count": 60,
+      "dynamic_nodes": 8,
+      "kinematic_nodes": 0,
+      "simulation_nodes": 8,
+      "collision_nodes": 8,
+      "simulation_elements": 5,
+      "collision_elements": 5,
+      "active_deformable_collider_count": 1,
+      "collision_edge_median": 14.142136386268898,
+      "scene_query": {
+        "available": true,
+        "hit_plate": false,
+        "raw": "{'hit': False}",
+        "methods": [
+          "raycast_all",
+          "raycast_any",
+          "raycast_closest"
+        ]
+      },
+      "collision_enabled_table_result": "inferred_true_no_filters",
+      "collision_success": false
+    },
+    {
+      "case": "C11_custom_coupon_v5f_plate",
+      "coupon_kind": "custom",
+      "plate_kind": "v5f",
+      "explicit_mass": false,
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_C11_custom_coupon_v5f_plate.usd",
+      "deformable_build_ok": true,
+      "free_motion_baseline": "not_separate_for_this_case",
+      "initial_gap": 2.0,
+      "first_geometric_approach_step": 18,
+      "first_velocity_change_step": null,
+      "minimum_gap": -4.000149726867676,
+      "maximum_penetration": 4.000149726867676,
+      "final_velocity": -49.999659061431885,
+      "maximum_relative_node_deformation": 2.2222980828284235e-05,
+      "all_finite": true,
+      "callback_count": 60,
+      "dynamic_nodes": 8,
+      "kinematic_nodes": 0,
+      "simulation_nodes": 8,
+      "collision_nodes": 8,
+      "simulation_elements": 5,
+      "collision_elements": 5,
+      "active_deformable_collider_count": 1,
+      "collision_edge_median": 14.142136386268898,
+      "scene_query": {
+        "available": true,
+        "hit_plate": false,
+        "raw": "{'hit': False}",
+        "methods": [
+          "raycast_all",
+          "raycast_any",
+          "raycast_closest"
+        ]
+      },
+      "collision_enabled_table_result": "inferred_true_no_filters",
+      "collision_success": false
+    },
+    {
+      "case": "M0_density_binding",
+      "coupon_kind": "custom",
+      "plate_kind": "official",
+      "explicit_mass": false,
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_M0_density_binding.usd",
+      "deformable_build_ok": true,
+      "free_motion_baseline": "not_separate_for_this_case",
+      "initial_gap": 2.0,
+      "first_geometric_approach_step": 18,
+      "first_velocity_change_step": null,
+      "minimum_gap": -4.000149726867676,
+      "maximum_penetration": 4.000149726867676,
+      "final_velocity": -49.999659061431885,
+      "maximum_relative_node_deformation": 2.2222980828284235e-05,
+      "all_finite": true,
+      "callback_count": 60,
+      "dynamic_nodes": 8,
+      "kinematic_nodes": 0,
+      "simulation_nodes": 8,
+      "collision_nodes": 8,
+      "simulation_elements": 5,
+      "collision_elements": 5,
+      "active_deformable_collider_count": 1,
+      "collision_edge_median": 14.142136386268898,
+      "scene_query": {
+        "available": true,
+        "hit_plate": false,
+        "raw": "{'hit': False}",
+        "methods": [
+          "raycast_all",
+          "raycast_any",
+          "raycast_closest"
+        ]
+      },
+      "collision_enabled_table_result": "inferred_true_no_filters",
+      "collision_success": false
+    },
+    {
+      "case": "M1_explicit_mass",
+      "coupon_kind": "custom",
+      "plate_kind": "official",
+      "explicit_mass": true,
+      "usd": "assets/hybrid_finger/usd/coupon_plate_v5g_M1_explicit_mass.usd",
+      "deformable_build_ok": true,
+      "free_motion_baseline": "not_separate_for_this_case",
+      "initial_gap": 2.0,
+      "first_geometric_approach_step": 18,
+      "first_velocity_change_step": null,
+      "minimum_gap": -4.000149726867676,
+      "maximum_penetration": 4.000149726867676,
+      "final_velocity": -49.999659061431885,
+      "maximum_relative_node_deformation": 2.2222980828284235e-05,
+      "all_finite": true,
+      "callback_count": 60,
+      "dynamic_nodes": 8,
+      "kinematic_nodes": 0,
+      "simulation_nodes": 8,
+      "collision_nodes": 8,
+      "simulation_elements": 5,
+      "collision_elements": 5,
+      "active_deformable_collider_count": 1,
+      "collision_edge_median": 14.142136386268898,
+      "scene_query": {
+        "available": true,
+        "hit_plate": false,
+        "raw": "{'hit': False}",
+        "methods": [
+          "raycast_all",
+          "raycast_any",
+          "raycast_closest"
+        ]
+      },
+      "collision_enabled_table_result": "inferred_true_no_filters",
+      "collision_success": false
+    }
+  ],
+  "first_successful_collision_case": "C00_official_deformable_official_plate",
+  "root_cause": "v5f/custom authoring or plate variant should be compared against C00.",
+  "final_report": "results/validated/runtime_validation_v5g_collision_registration/final_report.md"
+}

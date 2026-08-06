@@ -2,7 +2,7 @@
 
 ## Fixed
 
-- Replaced Python `PROJECT = Path("/root/autodl-tmp/hybrid_finger_sim")` with `HYBRID_FINGER_SIM_ROOT` fallback logic.
+- Replaced Python `PROJECT = Path("PROJECT_ROOT")` with `HYBRID_FINGER_SIM_ROOT` fallback logic.
 - Rewrote project-internal USD references from absolute paths to relative asset paths using USD/Sdf APIs.
 - Rewrote project-internal paths in JSON/YAML/text records to relative paths where practical.
 

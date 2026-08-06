@@ -1,6 +1,6 @@
 source:
   visual_usd: assets/hybrid_finger/usd/soft_hard_visual.usd
-  material_readback_json: results/silicone_material_v1/material_readback.json
+  material_readback_json: results/diagnostic/silicone_material_v1/material_readback.json
 
 output:
   usd: assets/hybrid_finger/usd/soft_hard_bending_with_silicone_real_torque_v1.usd
