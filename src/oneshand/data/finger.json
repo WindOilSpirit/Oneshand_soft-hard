@@ -1,0 +1,21 @@
+{
+  "arm_m": 0.12,
+  "radius_m": 0.008,
+  "torque_limit_nm": 0.65,
+  "q_limit_rad": 0.35,
+  "slide_limit_m": 0.012,
+  "slide_stiffness_n_m": 900.0,
+  "slide_damping_ns_m": 8.0,
+  "pad_mass_kg": 0.04,
+  "analytic_inertia_kg_m2": 0.002,
+  "analytic_joint_damping_nms": 0.12,
+  "analytic_contact_stiffness_n_m": 9000.0,
+  "analytic_contact_damping_ns_m": 3.0,
+  "robot_prim": "/World/Finger",
+  "pad_prim": "/World/Finger/Pad",
+  "plate_prim": "/World/Plate",
+  "active_joint": "Hinge",
+  "passive_joint": "Compression",
+  "rigid_asset": "single_joint_rigid.usda",
+  "soft_asset": "single_joint_soft.usda"
+}

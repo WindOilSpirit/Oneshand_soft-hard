@@ -1,4 +1,0 @@
-joint,drive_type,angular_stiffness_raw,angular_stiffness_Nm_per_rad_if_stage_torque,angular_damping_raw,angular_damping_Nm_s_per_rad_if_stage_torque,maxForce_raw,max_torque_Nm_if_stage_torque,targetPosition,targetVelocity
-theta1_part3_to_part4,force,2000000.0,2.0,200000.0,0.2,100000000.0,100.0,0.0,0.0
-theta2_part2_to_part3,force,2000000.0,2.0,200000.0,0.2,100000000.0,100.0,0.0,0.0
-theta3_part1_to_part2,force,2000000.0,2.0,200000.0,0.2,100000000.0,100.0,0.0,0.0

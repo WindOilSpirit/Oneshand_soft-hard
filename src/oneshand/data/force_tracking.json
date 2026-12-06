@@ -1,0 +1,15 @@
+{
+  "physics_hz": 480,
+  "control_hz": 60,
+  "control_steps": 240,
+  "target_knots": [[0.0, 0.0], [0.4, 0.0], [1.0, 1.5], [1.6, 1.5], [2.05, 3.0], [2.6, 3.0], [3.1, 2.0], [4.0, 2.0]],
+  "gap_m": 0.012,
+  "gap_jitter_m": 0.001,
+  "contact_threshold_n": 0.05,
+  "force_limit_n": 15.0,
+  "tolerance_n": 0.35,
+  "hold_s": 0.25,
+  "evaluation_start_s": 0.4,
+  "reward_effort": 0.02,
+  "reward_effort_change": 0.05
+}

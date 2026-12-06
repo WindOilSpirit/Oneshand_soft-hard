@@ -1,6 +1,0 @@
-{
-  "final_E_pending_experiment": true,
-  "experimental_template": "data/experimental_ball_indentation_template.csv",
-  "available_simulated_curves": [],
-  "message": "No experimental displacement_m,force_n rows found. Only prediction curves can be plotted."
-}

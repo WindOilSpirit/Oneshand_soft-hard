@@ -1,6 +1,0 @@
-{
-  "status": "superseded",
-  "reason": "Ogden results using W=sum_i 2*mu_i/alpha_i^2 are invalid for the Ecoflex 00-10 source paper parameter convention.",
-  "invalid_result_label": "invalid_for_source_parameter_convention",
-  "known_invalid_ogden_projection_pa_approx": 53073
-}

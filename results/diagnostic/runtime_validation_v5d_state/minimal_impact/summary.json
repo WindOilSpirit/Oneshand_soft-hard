@@ -1,9 +1,0 @@
-{
-  "ran": false,
-  "reason": {
-    "free_translation_pass": false,
-    "active_deformable_collider_count": 1,
-    "collision_node_count": 8,
-    "collision_element_count": 5
-  }
-}

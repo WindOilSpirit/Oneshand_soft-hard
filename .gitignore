@@ -1,28 +1,15 @@
-# Python
 __pycache__/
-*.pyc
-*.pyo
-
-# Runtime logs
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.cache/
+.codex/
+auth.json
 logs/
 *.log
-
-# Local environments and caches
-conda_envs/
-pip_cache/
-conda_pkgs/
-tmp/
-.cache/
-
-# Isaac Sim / Omniverse caches
+runs/
 kit/
 ov/
 .nvidia-omniverse/
-
-# Codex credentials
-.codex/
-auth.json
-
-# Editors
-.vscode/
-.idea/

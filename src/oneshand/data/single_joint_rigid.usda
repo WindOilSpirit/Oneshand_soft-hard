@@ -1,0 +1,83 @@
+#usda 1.0
+(
+    defaultPrim = "Finger"
+    metersPerUnit = 1
+    kilogramsPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Finger" (
+    prepend apiSchemas = ["PhysicsArticulationRootAPI"]
+)
+{
+    def Xform "Base" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.15
+        float3 physics:diagonalInertia = (0.00002, 0.00002, 0.00002)
+
+        def Cube "Visual"
+        {
+            float3[] primvars:displayColor = [(0.25, 0.27, 0.30)]
+            double3 xformOp:scale = (0.013, 0.022, 0.013)
+            uniform token[] xformOpOrder = ["xformOp:scale"]
+        }
+    }
+
+    def Xform "Link" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        float physics:mass = 0.20
+        point3f physics:centerOfMass = (0.06, 0, 0)
+        float3 physics:diagonalInertia = (0.00002, 0.00026, 0.00026)
+
+        def Cube "Visual"
+        {
+            float3[] primvars:displayColor = [(0.33, 0.54, 0.75)]
+            double3 xformOp:translate = (0.06, 0, 0)
+            double3 xformOp:scale = (0.06, 0.008, 0.004)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+
+    def Xform "Pad" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        double3 xformOp:translate = (0.12, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+        float physics:mass = 0.04
+        float3 physics:diagonalInertia = (0.000001, 0.000001, 0.000001)
+
+        def Sphere "Contact" (
+            prepend apiSchemas = ["PhysicsCollisionAPI"]
+        )
+        {
+            double radius = 0.008
+            float3[] primvars:displayColor = [(0.33, 0.54, 0.75)]
+        }
+    }
+
+    def PhysicsFixedJoint "Anchor"
+    {
+        rel physics:body1 = </Finger/Base>
+    }
+
+    def PhysicsRevoluteJoint "Hinge"
+    {
+        uniform token physics:axis = "Y"
+        rel physics:body0 = </Finger/Base>
+        rel physics:body1 = </Finger/Link>
+        float physics:lowerLimit = -20.053523
+        float physics:upperLimit = 20.053523
+    }
+
+    def PhysicsFixedJoint "RigidPad"
+    {
+        rel physics:body0 = </Finger/Link>
+        rel physics:body1 = </Finger/Pad>
+        point3f physics:localPos0 = (0.12, 0, 0)
+    }
+}

@@ -1,4 +1,0 @@
-{
-  "error": "PhysX support for fabric is not enabled. Call '.enable_fabric()' first",
-  "traceback": "Traceback (most recent call last):\n  File \"scripts/validation/validate_minimal_prismatic_drive_v5m.py\", line 360, in run_g00\n    stage, tl = open_stage_for_physics(app, usd)\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts/validation/validate_minimal_prismatic_drive_v5m.py\", line 197, in open_stage_for_physics\n    SimulationManager.step(steps=1, update_fabric=True)\n  File \"/root/autodl-tmp/conda_envs/isaacsim6/lib/python3.12/site-packages/isaacsim/exts/isaacsim.core.simulation_manager/isaacsim/core/simulation_manager/impl/simulation_manager.py\", line 952, in step\n    raise ValueError(\"PhysX support for fabric is not enabled. Call '.enable_fabric()' first\")\nValueError: PhysX support for fabric is not enabled. Call '.enable_fabric()' first\n"
-}

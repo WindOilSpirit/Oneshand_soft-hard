@@ -1,4 +1,0 @@
-attempt_id,coordinate_source,coupon_bottom_world,plate_center_commanded,plate_center_readback,plate_top_world,actual_gap,failure_reason,next_change
-0,old_v5b_bottom_plate_vs_tensor_nodes,450.4074401855469,-1.0,-1.0,0.0,450.4074401855469,reproduces large old tensor-vs-plate gap,try USD world node AABB
-1,USD world node AABB,1.0,-2.5,-2.5,0.0,1.0,,use Tensor node AABB
-2,Tensor node AABB,450.4074401855469,446.9074401855469,446.9074401855469,449.4074401855469,1.0,,repair repeated transform or stop if no repeated transform found
