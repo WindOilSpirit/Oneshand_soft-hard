@@ -1,53 +1,62 @@
 # OnesHand 单关节实验库
 
-这个库提供可复用的单轮机器人任务执行流程。首个任务是动态法向接触力跟踪，当前范围包括机构建模、脚本控制、逐物理步记录、实时达标检测、独立指标计算和离线视频回放。任务与运行器之间预留了强化学习接口。
+这个库提供可复用的单轮机器人任务流程，包括动作接口、状态观测、逐物理步记录、实时判定和离线评测。正式仿真使用双半球接触机构，在 Isaac Sim 中比较刚性与线弹性柔性指尖的动态法向力跟踪。
 
 | 组别 | 机构 | 策略可见观测 |
 | --- | --- | --- |
-| R | 单转动关节，球形接触垫固定在指节上 | 关节角、关节角速度、目标力 |
-| S0 | 相同主动关节，接触垫由被动移动副连接 | 关节角、关节角速度、目标力 |
-| S1 | 与 S0 使用同一份机构资产和参数 | S0 的观测加接触垫压缩位移 |
+| R | PLA 指尖固定在刚性指节上 | 关节角、关节角速度、目标力 |
+| S0 | Ecoflex 00-10 指尖具有一个等效压缩自由度 | 同 R |
+| S1 | 与 S0 使用同一机构和物理参数 | 在 S0 的观测上增加指尖压缩位移 |
 
-原始 CAD 和完整手指 USD 保存在 [assets/hybrid_finger](assets/hybrid_finger)。实验使用另建的 [R 与 S 简化资产](src/oneshand/data)。两种简化机构共享刚体几何、质量和关节指令限制。活动关节接受 N·m 力矩指令，被动移动副由 USD 的零目标弹簧阻尼驱动。首版使用 SI、无重力和无摩擦接触。模型参数用于预实验搭建，需通过云端动力学和后续真机标定确定研究用值。
+参考控制器使用目标力前馈和关节速度阻尼，接触力由仿真单独记录。S0 和 S1 的参考控制器使用相同计算，柔性观测的增量价值须用能够利用该观测的控制器进行对照。当前框架提供在线采样接口，强化学习训练器尚待接入。
 
-## 本机运行
+## 双半球实验
 
-需要 Python 3.10 或以上。生成视频另需 PATH 中可用的 FFmpeg（含 libx264）。
+从 [SolidWorks 装配](assets/single_joint/solidworks_hemisphere/Single_Joint_Hemisphere.SLDASM) 导出的 [几何和质量积分](assets/single_joint/hemisphere-cad.json) 用于构建 USD、质量和惯量。正式工况开启重力，主动关节从水平静态平衡位置起步，两半球间隙为 1 mm。扭簧刚度为 0.10417 N·m/rad，阻尼暂定 0.0025 N·m·s/rad，两组分别按自身重力矩设置无载角和预紧力矩。刚性部件采用实心 PLA 的名义密度 1240 kg/m³，柔性指尖的线弹性刚度为 500.72 N/m，阻尼暂定 8 N·s/m。名义密度、弹簧和阻尼仍需实物标定。 [机械配置](src/oneshand/data/hemisphere_experiment.json) · [Ecoflex 参数](src/oneshand/data/ecoflex_00_10.json)
+
+使用已安装 **Isaac Sim 6.0.1** 的 Python，从仓库根目录执行。建议先完成零力矩检查，再运行正弦跟踪。
 
 ```sh
 python -m pip install -e ".[replay]"
-python -m unittest discover -s tests -v
-oneshand run --backend analytic --group R --seed 0 --output runs/R.jsonl
-oneshand run --backend analytic --group S0 --seed 0 --output runs/S0.jsonl
-oneshand run --backend analytic --group S1 --seed 0 --output runs/S1.jsonl
-oneshand metrics runs/S1.jsonl --metric rmse_n --metric success
-oneshand replay runs/S1.jsonl --output runs/S1.mp4
+cad=assets/single_joint/hemisphere-cad.json
+
+for group in R S0; do
+  python tools/record_hemisphere.py "$group" "$cad" "runs/zero-$group" \
+    --controller zero --duration-s 10 --no-video
+  python tools/record_hemisphere.py "$group" "$cad" "runs/sine/$group" \
+    --target-profile sine
+done
+
+python -m oneshand.cli metrics runs/sine/S0/episode.jsonl
+ffmpeg -framerate 24 -i runs/sine/R/frames/%05d.png \
+  -framerate 24 -i runs/sine/S0/frames/%05d.png \
+  -filter_complex hstack -pix_fmt yuv420p -c:v libx264 runs/sine/comparison.mp4
+
+python -m pip install -e ".[plots]"
+python tools/plot_force_time_panels.py runs/sine
 ```
 
-`analytic` 是验证代码流程的平面集总模型。它不加载 PhysX 求解器，其结果仅用于检查流程与数据边界。视频根据记录的机构状态和力轨迹绘制，可离线生成。每次运行选择一个新的输出文件，避免覆盖实验记录。使用 `--gap-m` 可显式给定平面间隙，使用 `--task-config` 可传入修改后的完整任务 JSON。
+每次选择新的输出目录。输出包含 `episode.jsonl`、`metrics.json` 和 USD 场景。启用录制时还会保存带仿真步号索引的 RTX 相机帧。`--no-video` 仅跳过相机和录制。场景文件包含机构、碰撞和质量属性，运行器根据配置在每个物理步施加被动扭簧力矩。
 
-## 云端 Isaac Sim
+[正弦任务配置](src/oneshand/data/force_tracking_sine.json) 采用 480 Hz 物理步和 60 Hz 控制步，前 1 秒平滑建立接触，之后以 0.5 Hz 在 0.4–1.0 N 之间跟踪 5 个完整周期。评估段要求至少 95% 的物理步保持接触且误差在 ±0.15 N 内。初次云端验证中，两组均达标，R 和 S0 的 RMSE 分别为 0.010 N 和 0.079 N。零主动驱动力矩测试中，两组 10 秒内保持约 1 mm 间隙，接触力为零。这些是单次仿真结果。
 
-云端以旧仓库使用过的 **Isaac Sim 6.0.1** 为适配目标。使用该环境的 Python 从仓库根目录执行。NVIDIA 的安装方式取决于云端镜像，已有运行时可直接安装本项目。
+重新导出 CAD 需要 Windows、SolidWorks 2025 和 `pywin32`。导出以保存后的装配为输入，保留部件变换和单位密度下的质量积分。 [资产说明与导出命令](assets/README_zh.md)
+
+## 本机流程检查
+
+使用 Python 3.10 或以上。解析后端和早期球–平面 USD 用于检查框架接口与数据边界。
 
 ```sh
-# 在 Isaac Sim 的 Python 环境中
 python -m pip install -e .
-python -m oneshand.cli run --backend isaac --group R --controller zero --gap-m 0.012 --output runs/cloud-R-zero.jsonl
-python -m oneshand.cli run --backend isaac --group R --controller sweep --gap-m 0.012 --output runs/cloud-R-sweep.jsonl
-python -m oneshand.cli run --backend isaac --group S0 --controller sweep --gap-m 0.012 --output runs/cloud-S0-sweep.jsonl
-python tools/check_contact.py runs/cloud-R-zero.jsonl runs/cloud-R-sweep.jsonl runs/cloud-S0-sweep.jsonl
+python -m unittest discover -s tests -v
+oneshand run --backend analytic --group R --output runs/analytic-R.jsonl
+oneshand metrics runs/analytic-R.jsonl
 ```
-
-通过开环核验后，分别用 `--controller reference` 运行 R、S0、S1。先使用相同的间隙和种子，再增加测试工况。适配器启动 headless Kit，通过 USD 建机构和固定接触平面，读关节状态，并按 pad–plate 配对读取接触力。测力使用实际物理步长换算冲量并投影到世界 +Z。项目已在本机验证 USD 打开和引用解析，Isaac 运行、接触测力和原生动力学尚待云端验证。[Isaac Sim 6.0 Core Prims API](https://docs.isaacsim.omniverse.nvidia.com/6.0.0/py/source/deprecated/isaacsim.core.prims/docs/index.html)
 
 ## 框架接口
 
-- [core.py](src/oneshand/core.py) 定义仿真、任务和控制器接口。新机器人提供 `reset`、`tick` 和带单位、模式、限位的动作通道即可。新任务定义观测、目标、奖励、实时判定和回合结束结果。运行器无需感知 USD、接触体或具体观测字段。
-- `Environment.reset(seed, scenario)` 返回初始观测。`step(action)` 返回下一观测、奖励、终止及截断标志。控制器可在每个控制步提交全部或部分动作，未提交的通道保持上一次生效指令。首步之前使用通道默认值。
-- [recording.py](src/oneshand/recording.py) 支持流式 JSONL 和按名称选择的独立指标。新任务可以注册自己的指标映射，调用同一评测函数。内置 CLI 暴露当前单关节任务。
-- 奖励和评测通过任务的真值通道读取数据。后续在线 RL 使用 `reset/step` 自行采样，数据训练可读取记录中的观测与动作。当前尚未接入训练器。
+- [core.py](src/oneshand/core.py) 定义仿真、任务和控制器协议。机器人实现 `reset`、`tick` 和带单位与限值的动作通道。任务定义观测、目标、奖励、达标与终止。
+- `Environment.reset(seed, scenario)` 返回初始观测，`step(action)` 返回下一观测、奖励、终止和截断标志。未提交的动作通道保持上一条生效指令。
+- [recording.py](src/oneshand/recording.py) 提供流式 JSONL 和按名称选择的离线指标。奖励和评测可访问仿真真值，策略只接收任务配置允许的观测。
 
-首版默认物理 480 Hz、控制 60 Hz，每条控制指令作用于最多 8 个物理子步。记录含生效配置、资产哈希、初态、请求与施加指令、逐物理步真值与事件、控制更新后的奖励，以及回合结论。成功判定要求结束前连续保持在容差带内。RMSE 与最大正超调从配置的评测起点计算，稳定时间按最后一次目标变化结束后的持续入带时间计算。成功和安全终止单独保留，稳定时间无法确定时输出 `null`。
-
-旧仓库的工作结论和资产使用边界见 [迁移笔记](docs/legacy.md)。
+原始完整手指资产保存在 [assets/hybrid_finger](assets/hybrid_finger)。参考项目的经验和保留资产见 [迁移笔记](docs/legacy.md)。

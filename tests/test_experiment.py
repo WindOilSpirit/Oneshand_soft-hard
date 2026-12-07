@@ -53,6 +53,22 @@ class ExperimentTests(unittest.TestCase):
         self.assertGreater(result["rmse_n"], 0)
         self.assertEqual(rows[-1]["reason"], "time_limit")
 
+    def test_sinusoid_evaluates_complete_cycles_after_contact_ramp(self):
+        config = json.loads((DATA / "force_tracking_sine.json").read_text())
+        task = ForceTracking({**self.config, **config}, ())
+        hz = config["physics_hz"]
+        ticks = config["control_steps"] * hz // config["control_hz"]
+        for time, force in ((0, 0), (0.5, 0.2), (1, 0.4), (1.5, 0.7), (2, 1.0), (3, 0.4)):
+            self.assertAlmostEqual(task.target(time), force)
+        for matches in (True, False):
+            task.reset(0, {"gap_m": 0.001})
+            for tick in range(1, ticks + 1):
+                time = tick / hz
+                force = task.target(time) if matches or time > 10.5 else 0.0
+                self.assertFalse(task.inspect({"normal_force_n": force}, time).terminated)
+            self.assertEqual(task.evaluation_samples, 4800)
+            self.assertEqual(task.finish().success, matches)
+
     def test_generic_runner_supports_partial_commands_and_substep_terminal(self):
         class Sim:
             physics_hz = 8

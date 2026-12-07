@@ -13,3 +13,4 @@ runs/
 kit/
 ov/
 .nvidia-omniverse/
+~$*.SLD*

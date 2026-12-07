@@ -1,0 +1,19 @@
+{
+  "gravity_m_s2": 9.81,
+  "horizontal_gap_m": 0.001,
+  "pla": {
+    "density_kg_m3": 1240.0,
+    "tensile_modulus_pa": 2300000000.0,
+    "density_basis": "Fully dense Prusament PLA; substitute measured effective density for printed parts",
+    "source": "https://prusament.com/wp-content/uploads/2022/10/PLA_Prusament_TDS_2021_10_EN.pdf"
+  },
+  "ecoflex_density_kg_m3": 1040.0,
+  "torsion_spring": {
+    "wire_modulus_pa": 200000000000.0,
+    "wire_diameter_m": 0.001,
+    "mean_coil_diameter_m": 0.010,
+    "active_turns": 3,
+    "damping_nms_per_rad": 0.0025,
+    "source": "https://mechanics.ju.se/MachineElements/springs.html"
+  }
+}

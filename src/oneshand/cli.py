@@ -23,7 +23,8 @@ def run(args):
     finger = Finger(**read_config(None, "finger.json"))
     variant, fields = GROUPS[args.group]
     task = ForceTracking(config, fields)
-    controller = ScriptController(finger.arm_m, args.controller, args.update_every)
+    controller = ScriptController(finger.arm_m, args.controller, args.update_every,
+                                  **config.get("reference_controller", {}))
     scenario = None if args.gap_m is None else {"gap_m": args.gap_m}
     asset = finger.asset(variant)
     metadata = {

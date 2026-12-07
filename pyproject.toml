@@ -11,6 +11,7 @@ requires-python = ">=3.10"
 
 [project.optional-dependencies]
 replay = ["Pillow>=9"]
+plots = ["matplotlib>=3.8"]
 
 [project.scripts]
 oneshand = "oneshand.cli:main"

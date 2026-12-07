@@ -1,6 +1,6 @@
 """Dynamic normal-force tracking, independent of the simulator."""
 from bisect import bisect_right
-from math import isfinite, sqrt
+from math import cos, isfinite, pi, sqrt, tau
 from random import Random
 
 from .core import Status
@@ -16,6 +16,18 @@ class ForceTracking:
     def __init__(self, config: dict, fields: tuple[str, ...]):
         self.config = config
         self.fields = fields
+        self.sinusoid = config.get("sinusoid")
+        if self.sinusoid is not None:
+            s = self.sinusoid
+            if (not all(isfinite(s[key]) for key in ("mean_n", "amplitude_n", "frequency_hz", "ramp_s"))
+                    or not 0 < s["amplitude_n"] < s["mean_n"] or s["frequency_hz"] <= 0
+                    or s["ramp_s"] <= 0):
+                raise ValueError("invalid positive-force sinusoid")
+            if config["evaluation_start_s"] != s["ramp_s"]:
+                raise ValueError("the sinusoidal evaluation must start after the contact ramp")
+            if not 0 < config["min_tracking_fraction"] <= 1:
+                raise ValueError("invalid minimum tracking fraction")
+            return
         self.times, self.targets = zip(*config["target_knots"])
         if (any(not isfinite(time) for time in self.times) or self.times[0] != 0
                 or any(a >= b for a, b in zip(self.times, self.times[1:]))):
@@ -33,9 +45,19 @@ class ForceTracking:
         self.in_contact = self.in_band = False
         self.band_since = None
         self.held = False
+        self.in_band_samples = self.evaluation_samples = 0
         return {"gap_m": gap}
 
     def target(self, time_s):
+        if self.sinusoid is not None:
+            s = self.sinusoid
+            if time_s <= s["ramp_s"]:
+                return (s["mean_n"] - s["amplitude_n"]) * (
+                    1 - cos(pi * time_s / s["ramp_s"])
+                ) / 2
+            return s["mean_n"] - s["amplitude_n"] * cos(
+                tau * s["frequency_hz"] * (time_s - s["ramp_s"])
+            )
         right = bisect_right(self.times, time_s)
         if right == len(self.times):
             return self.targets[-1]
@@ -52,6 +74,8 @@ class ForceTracking:
     def inspect(self, truth, time_s):
         force = truth["normal_force_n"]
         contact = force >= self.config["contact_threshold_n"]
+        if self.sinusoid is not None:
+            return self._inspect_sinusoid(force, contact, time_s)
         in_band = (contact and time_s >= self.config["evaluation_start_s"]
                    and abs(force - self.target(time_s)) <= self.config["tolerance_n"])
         events = []
@@ -69,6 +93,18 @@ class ForceTracking:
                           reason="force_limit")
         return Status(tuple(events), success=self.held)
 
+    def _inspect_sinusoid(self, force, contact, time_s):
+        events = []
+        if contact != self.in_contact:
+            events.append("contact_established" if contact else "contact_lost")
+        self.in_contact = contact
+        if time_s > self.config["evaluation_start_s"]:
+            self.evaluation_samples += 1
+            self.in_band_samples += contact and abs(force - self.target(time_s)) <= self.config["tolerance_n"]
+        if force > self.config["force_limit_n"]:
+            return Status(tuple(events + ["force_limit_exceeded"]), terminated=True, reason="force_limit")
+        return Status(tuple(events))
+
     def reward(self, truth, time_s, action, previous):
         error = truth["normal_force_n"] - self.target(time_s)
         effort = action["hinge"]
@@ -76,11 +112,17 @@ class ForceTracking:
                 - self.config["reward_effort_change"] * (effort - previous["hinge"])**2)
 
     def finish(self):
+        if self.sinusoid is not None:
+            fraction = self.in_band_samples / self.evaluation_samples if self.evaluation_samples else 0
+            return Status(success=fraction >= self.config["min_tracking_fraction"], reason="time_limit")
         return Status(success=self.held, reason="time_limit")
 
 
 def tracking_samples(rows):
-    start = rows[0]["task"]["evaluation_start_s"]
+    config = rows[0]["task"]
+    start = config["evaluation_start_s"]
+    if "sinusoid" in config:
+        return [row for row in rows if row["kind"] == "physics" and row["time_s"] > start]
     return [row for row in rows if row["kind"] == "physics" and row["time_s"] >= start]
 
 
@@ -101,6 +143,8 @@ def overshoot(rows):
 
 def settling_time(rows):
     config = rows[0]["task"]
+    if "sinusoid" in config:
+        return None
     knots = config["target_knots"]
     final_change = max((right[0] for left, right in zip(knots, knots[1:])
                         if left[1] != right[1]), default=0.0)
@@ -129,12 +173,15 @@ METRICS = {
 
 
 class ScriptController:
-    def __init__(self, arm_m: float, mode: str, update_every: int = 1):
+    def __init__(self, arm_m: float, mode: str, update_every: int = 1, *,
+                 velocity_damping_nms_per_rad: float = 0.18, approach_bias_nm: float = 0.018):
         if update_every < 1:
             raise ValueError("update_every must be positive")
         self.arm_m = arm_m
         self.mode = mode
         self.update_every = update_every
+        self.velocity_damping = velocity_damping_nms_per_rad
+        self.approach_bias = approach_bias_nm
 
     def reset(self, seed):
         pass
@@ -149,5 +196,5 @@ class ScriptController:
         else:
             force = observation["target_force_n"]
             # A small approach bias brings the finger into contact at the first ramp.
-            effort = self.arm_m * force + (0.018 if 0.4 <= time_s < 1.0 else 0.0)
-        return {"hinge": effort - 0.18 * observation["qd_rad_s"]}
+            effort = self.arm_m * force + (self.approach_bias if 0.4 <= time_s < 1.0 else 0.0)
+        return {"hinge": effort - self.velocity_damping * observation["qd_rad_s"]}

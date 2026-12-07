@@ -1,0 +1,24 @@
+{
+  "physics_hz": 480,
+  "control_hz": 60,
+  "control_steps": 660,
+  "sinusoid": {
+    "mean_n": 0.7,
+    "amplitude_n": 0.3,
+    "frequency_hz": 0.5,
+    "ramp_s": 1.0
+  },
+  "evaluation_start_s": 1.0,
+  "gap_m": 0.001,
+  "gap_jitter_m": 0.0,
+  "contact_threshold_n": 0.05,
+  "tolerance_n": 0.15,
+  "min_tracking_fraction": 0.95,
+  "force_limit_n": 3.0,
+  "reward_effort": 0.02,
+  "reward_effort_change": 0.05,
+  "reference_controller": {
+    "velocity_damping_nms_per_rad": 0.006,
+    "approach_bias_nm": 0.0
+  }
+}
